@@ -1,0 +1,16 @@
+# Raw exports stay on your machine. Only the normalised places.json is committed.
+raw/
+
+# Notebook renders: regenerate them, never commit them.
+notebooks/out/
+notebooks/.check-*.ipynb
+
+# Your own privacy settings. redact.csv holds the coordinates of the places
+# this project exists to keep off the map — committing it publishes exactly
+# what it hides. exclude.txt holds their names. Both stay on your machine;
+# the .example files next to them show the format.
+redact.csv
+exclude.txt
+
+# Overpass responses, cached so a re-run is not a re-download.
+.osm-cache.json

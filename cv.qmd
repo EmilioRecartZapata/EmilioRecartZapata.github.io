@@ -18,7 +18,7 @@ description: "Academic curriculum vitae: education, research positions, teaching
 [2025 – present]{.tl-when}
 
 ::: {.tl-what}
-PhD candidate, Social Neuroscience and Cognition
+PhD student, Social Neuroscience and Cognition
 :::
 
 ::: {.tl-where}

@@ -1,0 +1,23 @@
+---
+title: "Projects"
+pagetitle: "Projects"
+description: "Side projects: small, self-contained analyses built end to end, usually on data I collected myself."
+listing:
+  id: projects
+  contents: "projects/*/index.qmd"
+  type: default
+  sort: "date desc"
+  fields: [title, description, categories]
+  filter-ui: false
+  sort-ui: false
+  page-size: 30
+---
+
+Work that does not belong in a paper. Each of these is a small analysis I built
+end to end — getting the data out, deciding what it can and cannot support, and
+putting the result somewhere I can look at it. Most of them run on data about
+myself, which is a cheap way to practise on a dataset whose errors you can
+actually recognise.
+
+::: {#projects}
+:::

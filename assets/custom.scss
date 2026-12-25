@@ -579,3 +579,583 @@ a {
   li { margin-bottom: .3rem; }
   ul { max-width: 62ch; }
 }
+
+// ── Places map ────────────────────────────────────────────────────────────
+// Sequential red ramp for the heat layer: one hue (spread 9°), monotone
+// lightness. The lightest step may recede into the surface because it means
+// "near zero". $heat-ink is the mark colour and clears 3:1 against $paper;
+// the discrete steps used for the hour/day charts start at $heat-3, the
+// lightest step that still clears 2:1 on this surface.
+$heat-1: #fde8e0;
+$heat-2: #fbcdbd;
+$heat-3: #f29b7c;
+$heat-4: #e8653f;
+$heat-5: #d14a28;
+$heat-6: #ad2f15;
+$heat-7: #8f2510;
+$heat-ink: #bd3418;
+
+.places-root {
+  margin: 1.6rem 0 0;
+}
+
+// Filters sit in one row above the map.
+.pl-controls {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  flex-wrap: wrap;
+  margin-bottom: .85rem;
+}
+
+.pl-spacer { flex: 1 1 auto; }
+
+.pl-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+}
+
+.pl-chip {
+  font-size: .8rem;
+  font-weight: 500;
+  padding: .3rem .72rem;
+  border: 1px solid $rule;
+  border-radius: 999px;
+  background: #fff;
+  color: $ink-soft;
+  cursor: pointer;
+  transition: background .16s ease, color .16s ease, border-color .16s ease;
+
+  &:hover { border-color: $accent; color: $accent; }
+  &.is-on {
+    background: $accent-soft;
+    border-color: $accent;
+    color: $accent-deep;
+  }
+  &:focus-visible { outline: 2px solid $accent; outline-offset: 2px; }
+}
+
+.pl-field {
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+  font-size: .8rem;
+  color: $ink-soft;
+
+  select {
+    font-family: inherit;
+    font-size: .8rem;
+    padding: .28rem 1.5rem .28rem .5rem;
+    border: 1px solid $rule;
+    border-radius: 7px;
+    background: #fff;
+    color: $ink;
+    cursor: pointer;
+    &:focus-visible { outline: 2px solid $accent; outline-offset: 1px; }
+  }
+}
+
+.pl-toggle {
+  display: inline-flex;
+  border: 1px solid $rule;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fff;
+
+  button {
+    font-family: inherit;
+    font-size: .8rem;
+    font-weight: 500;
+    padding: .3rem .8rem;
+    border: 0;
+    background: transparent;
+    color: $ink-soft;
+    cursor: pointer;
+    transition: background .16s ease, color .16s ease;
+
+    + button { border-left: 1px solid $rule; }
+    &:hover { color: $accent; }
+    &.is-on { background: $accent; color: #fff; }
+    &:focus-visible { outline: 2px solid $accent; outline-offset: -2px; }
+  }
+}
+
+.pl-mapwrap { position: relative; }
+
+#pl-map {
+  height: 520px;
+  border: 1px solid $rule;
+  border-radius: 12px;
+  background: $paper-2;
+  z-index: 0;
+
+  .leaflet-container { font-family: inherit; }
+
+
+  .leaflet-control-attribution {
+    background: rgba(252, 251, 249, .82);
+    font-size: .68rem;
+    color: $ink-soft;
+    a { color: $ink-soft; }
+  }
+}
+
+@media (max-width: 575px) {
+  #pl-map { height: 380px; }
+}
+
+.pl-legend {
+  position: absolute;
+  left: .85rem;
+  bottom: .85rem;
+  z-index: 400;
+  display: flex;
+  align-items: center;
+  gap: .45rem;
+  padding: .32rem .6rem;
+  border: 1px solid $rule;
+  border-radius: 999px;
+  background: rgba(252, 251, 249, .93);
+  backdrop-filter: blur(6px);
+}
+
+.pl-legend-label {
+  font-size: .7rem;
+  color: $ink-soft;
+  white-space: nowrap;
+}
+
+.pl-ramp {
+  display: block;
+  width: 84px;
+  height: 7px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, $heat-2, $heat-3, $heat-4, $heat-5, $heat-6, $heat-7);
+}
+
+// The basemap carries no labels, so nothing needs muting.
+#pl-map .leaflet-tile-pane { filter: none; }
+
+.pl-empty {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  font-size: .9rem;
+  color: $ink-soft;
+  background: rgba(252, 251, 249, .9);
+  border-radius: 12px;
+  z-index: 410;
+}
+
+.pl-empty-inline {
+  margin: 0;
+  padding: 2rem 1rem;
+  text-align: center;
+  font-size: .9rem;
+  color: $ink-soft;
+}
+
+// ── Stat row ──────────────────────────────────────────────────────────────
+.pl-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2.4rem;
+  margin: 1.1rem 0 .2rem;
+  padding-top: .1rem;
+}
+
+.pl-stat {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.pl-num {
+  font-family: $headings-font-family;
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: $ink;
+  font-variant-numeric: tabular-nums;
+}
+
+.pl-lab {
+  font-size: .78rem;
+  color: $ink-soft;
+  letter-spacing: .02em;
+  margin-top: .15rem;
+}
+
+// ── Bars ──────────────────────────────────────────────────────────────────
+.pl-barhead {
+  display: flex;
+  justify-content: flex-end;
+  margin: -.5rem 0 1rem;
+}
+
+.pl-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;              // 2px surface gap between adjacent fills
+  margin-bottom: 1.6rem;
+}
+
+.pl-bar {
+  display: grid;
+  grid-template-columns: 9.5rem 1fr;
+  align-items: center;
+  gap: .7rem;
+  padding: .18rem .25rem;
+  border-radius: 6px;
+  cursor: default;
+
+  &:hover, &:focus-visible { background: $paper-2; }
+  &:focus-visible { outline: 2px solid $accent; outline-offset: 0; }
+}
+
+.pl-bar-name {
+  font-size: .85rem;
+  color: $ink;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.pl-bar-track {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  height: 13px;
+  background: transparent;
+}
+
+.pl-bar-fill {
+  display: block;
+  flex: 0 0 auto;
+  height: 100%;
+  min-width: 3px;
+  background: $heat-ink;
+  border-radius: 0 4px 4px 0;   // rounded data-end, anchored to the baseline
+  transition: width .25s ease;
+}
+
+.pl-bar-val {
+  flex: 0 0 auto;
+  font-size: .8rem;
+  font-variant-numeric: tabular-nums;
+  color: $ink-soft;
+}
+
+@media (max-width: 575px) {
+  .pl-bar { grid-template-columns: 6.5rem 1fr; gap: .5rem; }
+  .pl-bar-name { font-size: .78rem; }
+}
+
+// ── Table view ────────────────────────────────────────────────────────────
+.pl-table {
+  margin-bottom: 1.4rem;
+  font-size: .86rem;
+
+  summary {
+    cursor: pointer;
+    color: $ink-soft;
+    font-size: .85rem;
+    width: fit-content;
+    &:hover { color: $accent; }
+    &:focus-visible { outline: 2px solid $accent; outline-offset: 2px; }
+  }
+}
+
+.pl-table-scroll {
+  margin-top: .8rem;
+  overflow-x: auto;
+
+  table { width: 100%; border-collapse: collapse; }
+  th, td {
+    text-align: left;
+    padding: .38rem .7rem .38rem 0;
+    border-bottom: 1px solid $rule;
+    white-space: nowrap;
+  }
+  th {
+    font-weight: 600;
+    font-size: .76rem;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+    color: $ink-soft;
+  }
+  td:first-child { white-space: normal; }
+  .num { text-align: right; font-variant-numeric: tabular-nums; padding-right: 0; }
+}
+
+// ── Shared tooltip ────────────────────────────────────────────────────────
+.pl-tip {
+  position: fixed;
+  z-index: 1000;
+  pointer-events: none;
+  max-width: 17rem;
+  padding: .45rem .65rem;
+  border: 1px solid $rule;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(23, 25, 29, .13);
+  font-size: .82rem;
+  line-height: 1.4;
+  color: $ink;
+
+  strong { display: block; font-weight: 600; }
+}
+
+.pl-tip-meta {
+  display: block;
+  margin-top: .12rem;
+  font-size: .76rem;
+  color: $ink-soft;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pl-bar-fill { transition: none; }
+}
+
+// ── Project page furniture ────────────────────────────────────────────────
+.proj-foot {
+  margin-top: 2.4rem;
+  padding-top: 1rem;
+  border-top: 1px solid $rule;
+  font-size: .86rem;
+  color: $ink-soft;
+  p { max-width: none; margin: 0; }
+  a { overflow-wrap: anywhere; }
+}
+
+// ── Journey playback ──────────────────────────────────────────────────────
+.pl-player {
+  display: flex;
+  align-items: center;
+  gap: .8rem;
+  margin-top: .8rem;
+  padding: .55rem .8rem;
+  border: 1px solid $rule;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.pl-playbtn {
+  flex: 0 0 auto;
+  min-width: 4.4rem;
+  font-family: inherit;
+  font-size: .82rem;
+  font-weight: 600;
+  padding: .34rem .9rem;
+  border: 0;
+  border-radius: 7px;
+  background: $heat-ink;
+  color: #fff;
+  cursor: pointer;
+  transition: background .16s ease;
+  &:hover { background: $heat-7; }
+  &:focus-visible { outline: 2px solid $heat-7; outline-offset: 2px; }
+}
+
+#pl-scrub {
+  flex: 1 1 auto;
+  min-width: 6rem;
+  accent-color: $heat-ink;
+  cursor: pointer;
+  &:focus-visible { outline: 2px solid $heat-ink; outline-offset: 3px; }
+}
+
+.pl-clock {
+  flex: 0 1 auto;
+  font-size: .78rem;
+  color: $ink-soft;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 17rem;
+  font-variant-numeric: tabular-nums;
+}
+
+// The head of the trail pulses so it reads as "now".
+.pl-head { animation: pl-pulse 1.6s ease-in-out infinite; }
+
+@keyframes pl-pulse {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: .55; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pl-head { animation: none; }
+}
+
+// ── When: hour columns and weekday bars ───────────────────────────────────
+.pl-when {
+  display: grid;
+  grid-template-columns: 1.65fr 1fr;
+  gap: 2.6rem;
+  margin-bottom: 1.4rem;
+
+  h3 {
+    margin: 0 0 .8rem;
+    font-size: .78rem;
+    font-weight: 600;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+    color: $ink-soft;
+    font-family: $font-family-sans-serif;
+  }
+}
+
+@media (max-width: 700px) {
+  .pl-when { grid-template-columns: 1fr; gap: 2rem; }
+}
+
+.pl-cols {
+  display: grid;
+  grid-template-columns: repeat(24, 1fr);
+  align-items: end;
+  gap: 2px;              // 2px surface gap between adjacent fills
+  height: 104px;
+}
+
+.pl-col {
+  display: flex;
+  align-items: flex-end;
+  height: 100%;
+  border-radius: 3px;
+  cursor: default;
+  &:hover, &:focus-visible { background: $paper-2; }
+  &:focus-visible { outline: 2px solid $heat-ink; outline-offset: 1px; }
+}
+
+.pl-col-fill {
+  display: block;
+  width: 100%;
+  min-height: 2px;
+  background: $heat-ink;
+  border-radius: 3px 3px 0 0;   // rounded data-end, anchored to the baseline
+}
+
+.pl-axis {
+  display: flex;
+  justify-content: space-between;
+  margin-top: .35rem;
+  font-size: .68rem;
+  color: $ink-soft;
+  font-variant-numeric: tabular-nums;
+}
+
+.pl-days {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.pl-day {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 15px;
+  border-radius: 3px;
+  cursor: default;
+  &:hover, &:focus-visible { background: $paper-2; }
+  &:focus-visible { outline: 2px solid $heat-ink; outline-offset: 1px; }
+}
+
+.pl-day-fill {
+  display: block;
+  height: 11px;
+  min-width: 2px;
+  background: $heat-ink;
+  border-radius: 0 4px 4px 0;
+}
+
+.pl-day-name {
+  margin-left: .5rem;
+  font-size: .74rem;
+  color: $ink-soft;
+}
+
+// ── Projects listing ──────────────────────────────────────────────────────
+// Quarto renders the listing into #listing-projects, not the #projects div
+// written in the source, and lays each post out as a grid with a thumbnail
+// column. There are no thumbnails here, so the row collapses to one column.
+#listing-projects {
+  margin-top: 2.2rem;
+
+  .quarto-post {
+    display: block;
+    padding: 1.4rem 0;
+    border-bottom: 1px solid $rule;
+  }
+
+  .quarto-post .thumbnail,
+  .quarto-post .metadata { display: none; }
+
+  .listing-title {
+    font-family: $headings-font-family;
+    font-size: 1.24rem;
+    font-weight: 600;
+    margin: 0 0 .45rem;
+
+    a {
+      text-decoration: none;
+      color: $ink;
+      &:hover { color: $accent; text-decoration: underline; }
+    }
+  }
+
+  .listing-categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem;
+    margin-bottom: .6rem;
+  }
+
+  .listing-category {
+    font-size: .72rem;
+    font-weight: 500;
+    padding: .2rem .62rem;
+    border: 0;
+    border-radius: 999px;
+    background: $accent-soft;
+    color: $accent-deep;
+    text-transform: none;
+    opacity: 1;
+    cursor: pointer;
+    &:hover { background: darken($accent-soft, 6%); }
+  }
+
+  .listing-description {
+    font-size: .94rem;
+    color: $ink-soft;
+    margin: 0;
+
+    a { color: inherit; text-decoration: none; }
+    p { margin: 0; max-width: 68ch; }
+  }
+}
+
+// ── Project video ──────────────────────────────────────────────────────────
+// The animation is the output of the second notebook, shown where the method
+// is described rather than at the top: it is evidence, not a hero image.
+.proj-video {
+  margin: 2rem 0 2.4rem;
+
+  video {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid $rule;
+    border-radius: 10px;
+    background: $paper-2;
+  }
+
+  figcaption {
+    margin-top: 0.7rem;
+    font-size: 0.86rem;
+    line-height: 1.5;
+    color: $ink-soft;
+  }
+}

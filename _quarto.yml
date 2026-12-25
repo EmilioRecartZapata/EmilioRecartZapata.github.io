@@ -1,14 +1,25 @@
 project:
   type: website
   output-dir: _site
+  # The notebooks are source to read on GitHub, not pages to render: Quarto
+  # would otherwise try to execute them against data that is deliberately
+  # gitignored.
+  render:
+    - "*.qmd"
+    - "projects/**/*.qmd"
+    - "!projects/places/notebooks/"
   resources:
     - "files/**"
     - "images/**"
     - "CNAME"
+    # Only the normalised data and the map script ship; places/raw/ never does.
+    - "projects/places/places.json"
+    - "projects/places/map.js"
+    - "projects/places/journey.mp4"
 
 website:
   title: "Emilio Recart"
-  description: "Psychologist and PhD candidate in Social Neuroscience and Cognition. Consciousness, decision-making and the neural bases of social cognition."
+  description: "Psychologist and PhD student in Social Neuroscience and Cognition. Consciousness, decision-making and the neural bases of social cognition."
   site-url: "https://emiliorecartzapata.github.io"
   favicon: images/favicon.svg
   open-graph: true
@@ -31,6 +42,8 @@ website:
         href: cv.qmd
       - text: "Participate"
         href: study.qmd
+      - text: "Projects"
+        href: projects.qmd
     right:
       - icon: mortarboard-fill
         href: "https://scholar.google.com/citations?user=3l2l_CUAAAAJ&hl=en"

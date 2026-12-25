@@ -12,6 +12,107 @@ Full list also on
 ## Peer-reviewed articles
 
 ::: {.pub}
+[2026]{.pub-year}
+
+::: {.pub-title}
+[Empathy and compassion are comparable between individuals with cervical spinal cord injury and controls, but their association with interoceptive sensibility differs](https://www.nature.com/articles/s41598-026-78229-3)
+:::
+
+::: {.pub-authors}
+Zepeda Vergara, A., Blanco-Madariaga, K., **Recart, E.**, Baquedano-Larraín, C., & Martínez-Pernía, D.
+:::
+
+::: {.pub-venue}
+Scientific Reports, article 78229 · 3 November 2026
+:::
+
+::: {.pub-links}
+[Article →](https://www.nature.com/articles/s41598-026-78229-3)
+[DOI →](https://doi.org/10.1038/s41598-026-78229-3)
+:::
+
+<details>
+<summary>Abstract</summary>
+::: {.abstract}
+The extent to which empathic and compassionate processes depend on bodily
+signaling remains a central and unresolved question in affective neuroscience.
+Although converging evidence suggests that empathy and compassion are shaped by
+bodily dynamics, it remains unclear how these processes are expressed when
+spinal body–brain signaling is extensively and chronically disrupted. We
+examined individuals with chronic cervical spinal cord injury (cSCI; n = 30)
+and healthy controls (n = 27) to determine whether chronic disruption of spinal
+bodily signaling is associated with differences in self-reported empathic and
+compassionate dispositions and interoceptive sensibility, and whether the
+associations of interoceptive sensibility with empathy-related dimensions and
+compassion differ according to injury status. Participants completed the
+Interpersonal Reactivity Index (IRI), Compassion Scale, and MAIA-2, and
+Bayesian regression models adjusted for age, affective symptoms, alexithymia,
+and perceived social support. No credible group differences emerged in the
+total or subscale scores of the IRI, Compassion Scale, or MAIA-2. Bayes-factor
+comparisons for the total scores favored models without group effects for the
+IRI (BF₀₁ = 3.43), Compassion Scale (BF₀₁ = 2.42), and MAIA-2 (BF₀₁ = 2.66),
+although the evidence was weak to moderate. Despite these broadly comparable
+self-reported profiles, the association between interoceptive sensibility and
+compassion differed by injury status. Greater interoceptive sensibility was
+strongly associated with greater compassion in controls, whereas this
+association was credibly weaker in cSCI. Together, these findings indicate that
+chronic disruption of spinal bodily signaling is not necessarily accompanied by
+differences in self-reported empathic and compassionate dispositions, but may
+be associated with differences in how interoceptive sensibility relates to
+compassion.
+:::
+</details>
+:::
+
+::: {.pub}
+[2025]{.pub-year}
+
+::: {.pub-title}
+[Role of ideology and the media in promoting familiarity and trust in political decisions: the case of Argentina's 2019 elections](https://www.frontiersin.org/journals/social-psychology/articles/10.3389/frsps.2025.1448677/full)
+:::
+
+::: {.pub-authors}
+**Recart Zapata, E.**, Alves Salgueiro, T., & Fernández Larrosa, P. N.
+:::
+
+::: {.pub-venue}
+Frontiers in Social Psychology, 3, 1448677 · 25 April 2025
+:::
+
+::: {.pub-links}
+[Article →](https://www.frontiersin.org/journals/social-psychology/articles/10.3389/frsps.2025.1448677/full)
+[DOI →](https://doi.org/10.3389/frsps.2025.1448677)
+:::
+
+<details>
+<summary>Abstract</summary>
+::: {.abstract}
+Today's democratic systems are at a crossroads in the face of the rising "new
+right wing", a reactive form of political polarization. Although much research
+has studied the political polarization phenomenon, most focus on the United
+States and Europe. Previously, we have shown how repeating information or
+positively associating with content can cognitively induce certain political
+candidates' election. We assess whether familiarity and trust can be voting
+predictors using the 2019 Argentinean elections as a case study. Previously, we
+generated two databases from surveys conducted during the 2019 Argentinean
+presidential election (PASO election: 2,255 participants; general election:
+1,418 participants). A logistic regression model was used to predict the
+probability of choosing a given candidate using the familiarity with and trust
+in each candidate or consumed media outlets as predictor variables (features).
+We also evaluate voting communities in a cluster analysis associated with
+ideological self-perception or media consumption. Our results show that both
+familiarity and trust, social variables of political interest to manipulate,
+are key predictors of candidate choice. We find key links between these factors
+and ideology, media consumption, and candidate choice. We discuss our results
+in light of the effects of the two-party system, ideology, the role of the
+media, and their cognitive effects in favoring political polarization. These
+mechanisms' persistence only serves to erode people's freedoms, damaging
+relations between different groups and the democratic system in general.
+:::
+</details>
+:::
+
+::: {.pub}
 [2023]{.pub-year}
 
 ::: {.pub-title}
@@ -136,6 +237,24 @@ futuras investigaciones.
 ## Posters
 
 ::: {.entries}
+::: {.entry}
+[n.d.]{.entry-year}
+
+::: {.entry-body}
+[[Empatía y envejecimiento: un análisis comparativo de indicadores sensoriomotrices, autonómicos y subjetivos](https://openurl.ebsco.com/contentitem/gcd:196848436?sid=ebsco:plink:crawler-gcd&id=ebsco:gcd:196848436&crl=c&jrnl=07170297)]{.t}
+[Aluicio-González, A., Tejada, M. del C., Zepeda, A., Blanco, K., **Recart, E.**, & Martínez-Pernía, D. — *Revista Chilena de Neuro-Psiquiatría*]{.m}
+:::
+:::
+
+::: {.entry}
+[n.d.]{.entry-year}
+
+::: {.entry-body}
+[[Dinámicas cerebrales y autónomas de la resonancia corporal en interacción cara a cara: un estudio EEG neurofenomenológico](https://openurl.ebsco.com/contentitem/gcd:196848422?sid=ebsco:plink:crawler-gcd&id=ebsco:gcd:196848422&crl=c&jrnl=07170297)]{.t}
+[*Revista Chilena de Neuro-Psiquiatría*]{.m}
+:::
+:::
+
 ::: {.entry}
 [2023]{.entry-year}
 

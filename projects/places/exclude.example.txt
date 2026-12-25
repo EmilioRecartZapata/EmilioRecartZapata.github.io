@@ -1,0 +1,6 @@
+# One place name per line (case-insensitive). These never reach places.json.
+# Use it for anything you would not put on a public page: home, a partner's
+# place, a clinic, a workplace you would rather not pin.
+# Copy this file to exclude.txt and put your own in it.
+Home
+Work

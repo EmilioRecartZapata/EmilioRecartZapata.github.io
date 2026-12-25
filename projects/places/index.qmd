@@ -1,0 +1,332 @@
+---
+title: "Where I actually go"
+pagetitle: "Where I actually go · Project"
+description: "A year of my own location history — phone timeline plus the coordinates inside 3,251 photographs — cleaned, reverse-geocoded against OpenStreetMap and mapped."
+date: "2026-12-25"
+categories: [Python, Geospatial, Leaflet, OpenStreetMap, Personal data, Jupyter]
+---
+
+```{=html}
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+```
+
+I could not have told you, from memory, whether I spend more evenings in bars or
+in parks — or how much of my week happens inside a three-block radius. The
+question is answerable: my phone has been keeping the record all along. This is
+that record pulled out, cleaned, given names it did not have, and mapped.
+
+It comes from two exports that fail in opposite directions. The phone's own
+Timeline knows how long I stayed somewhere but only goes back to September, when
+I changed handsets. My photographs go back to January but know only the instant
+the shutter opened. Stacked, they cover the year; the gaps in one are the months
+the other has.
+
+The honest summary is at the bottom, under *What this does not show*. The data
+is noisier than it looks, and most of the work was deciding what not to claim.
+
+::: {.places-root .viz-root}
+
+```{=html}
+<div class="pl-controls" role="group" aria-label="Map controls">
+  <div class="pl-chips" id="pl-groups"></div>
+  <div class="pl-spacer"></div>
+  <div class="pl-toggle" role="radiogroup" aria-label="Map layer">
+    <button type="button" data-mode="heat" class="is-on" role="radio" aria-checked="true">Heat</button>
+    <button type="button" data-mode="points" role="radio" aria-checked="false">Points</button>
+    <button type="button" data-mode="journey" role="radio" aria-checked="false">Journey</button>
+  </div>
+</div>
+
+<div class="pl-mapwrap">
+  <div id="pl-map" role="application" aria-label="Map of visited places"></div>
+  <div class="pl-legend" id="pl-legend">
+    <span class="pl-legend-label">fewer</span>
+    <span class="pl-ramp" aria-hidden="true"></span>
+    <span class="pl-legend-label">more time spent</span>
+  </div>
+  <p class="pl-empty" id="pl-empty" hidden>No places match these filters.</p>
+</div>
+
+<div class="pl-player" id="pl-player" hidden>
+  <button type="button" id="pl-playbtn" class="pl-playbtn" aria-label="Play the trail">Play</button>
+  <input type="range" id="pl-scrub" min="0" max="0" value="0" step="1"
+         aria-label="Move through the trail">
+  <span class="pl-clock" id="pl-clock"></span>
+</div>
+
+<div class="pl-stats" id="pl-stats"></div>
+```
+
+## What kind of places
+
+Every point was matched against OpenStreetMap and given a type. The counts are
+places, not visits — going to the same bar four times counts once here.
+
+```{=html}
+<div class="pl-barhead" id="pl-barhead">
+  <div class="pl-toggle pl-toggle-sm" role="radiogroup" aria-label="Level of detail">
+    <button type="button" data-level="kind" class="is-on" role="radio" aria-checked="true">By type</button>
+    <button type="button" data-level="group" role="radio" aria-checked="false">By family</button>
+  </div>
+</div>
+
+<div class="pl-bars" id="pl-bars"></div>
+
+<details class="pl-table">
+  <summary>Table view</summary>
+  <div class="pl-table-scroll">
+    <table id="pl-table">
+      <thead>
+        <tr><th>Place</th><th>Type</th><th>City</th><th class="num">Visits</th><th class="num">Hours</th></tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</details>
+```
+
+## When
+
+Arrival times, from the start of each recorded visit.
+
+```{=html}
+<div id="pl-hours"></div>
+<div class="pl-tip" id="pl-tip" role="status" aria-live="polite" hidden></div>
+```
+
+:::
+
+## How it was built
+
+```
+takeout-*.zip (18 GB) ──→ photos.py ──→ raw/photo-points.csv
+                          reads the JSON        3,251 coordinates,
+                          sidecars inside       no image unpacked
+                          the archive
+                                                      │
+raw/Timeline.json ────────────────────────────────────┤
+                                                      ▼
+                                  ingest.py  ──→  places.json ──→ map.js
+                                  ├ parse        ├ 862 places
+                                  ├ merge        ├ 1,085 visits
+                                  ├ redact       ├ 1,078 trail steps
+                                  └ classify     └ hour/day series
+                                        │
+                                        └── .osm-cache.json
+```
+
+**Parse.** Google ships location history in at least four shapes. `ingest.py`
+reads the phone's `Timeline.json` (a flat array of segments), Android's
+`semanticSegments`, the legacy `Records.json`, and the old Semantic Location
+History folders, plus the Takeout files that still carry real place names —
+reviews and saved places.
+
+**Harvest.** The photo archive is the larger source and the one that needed the
+most restraint. Google Photos writes a small JSON sidecar beside every item,
+holding `photoTakenTime` and `geoData`; `photos.py` reads those sidecars
+**straight out of the zip archives** and never unpacks an image. 18 GB of
+archive goes in, a 139 kB three-column CSV comes out, and the photographs stay
+where they were. 539 of 3,790 items carried no location — Google writes `0, 0`
+when it has no fix, which taken literally is a point in the Gulf of Guinea — and
+two of the ten archive parts turned out to be the same file under different
+names, caught by hashing each one's first 8 MB.
+
+**Sessionise.** 3,251 photographs are not 3,251 visits; fourteen shots of one
+plate are one lunch. Points are bucketed to ~110 m and each bucket's timeline is
+cut wherever there is a gap longer than two hours, which leaves 1,039 sessions at
+780 distinct spots.
+
+**Merge.** The same café appears as many separate visits. They collapse onto
+Google's `placeID` where there is one, and onto a ~110 m coordinate bucket
+where there is not, carrying a visit count and a dwell total.
+
+**Redact.** Anything Google marks *Home* or *Work* is dropped, along with
+everything inside hand-drawn circles in `redact.csv` and any name in
+`exclude.txt` — before the public file is written. Eleven places were withheld
+this way. No street address reaches `places.json`; a point that has no name is
+described by what it is.
+
+**Classify.** The phone export gives coordinates and a `placeID`, but no name
+and no type. Nominatim returns buildings at that resolution, which is useless —
+asking it what sits at my coordinates returns "house". So the script queries
+**Overpass** instead, in batches: one request covers twenty points, unioning
+`around:80` filters over `amenity`, `leisure`, `tourism`, `historic`, `shop` and
+`aeroway`. Overpass does not say which filter matched which point, so results
+are assigned to the nearest point afterwards, preferring named POIs. Cities come
+from a second pass against Nominatim — one request per ~12 km cluster rather
+than one per place, which turns 862 requests into 38. Everything is cached in
+`.osm-cache.json`, so a re-run costs nothing. 600 of 862 places came back with a
+type; the remaining 262 are points with nothing tagged nearby, and they stay
+labelled as such rather than being guessed at.
+
+**Notebooks.** Two step-by-step walkthroughs sit in
+[`projects/places/notebooks/`](https://github.com/EmilioRecartZapata/EmilioRecartZapata.github.io/tree/main/projects/places/notebooks):
+one builds the heat map from the raw exports with `folium`, the other renders the
+film below frame by frame.
+
+That second notebook uses no mapping library at all: it projects each coordinate
+into Web Mercator by hand, downloads and mosaics the basemap tiles under the
+camera, and draws the trail with `PIL`. The camera is the part worth reading.
+
+Nothing in the export says when I was in a city, so the film works it out: walk
+the trail keeping a running centroid, start a new cluster whenever the next stop
+lands more than 35 km away, and call a cluster a city if it holds at least ten
+stops. That alone recovers the year's itinerary — São Paulo in January, Rio and
+Paraty in February, Mendoza in April, Buenos Aires in August, Pucón in
+November — with no gazetteer and no place-name lookup.
+
+The second thing the trail is asked for is **where the journeys are**, and my
+first answer was wrong in a way worth keeping. I looked for long legs: any hop
+over 120 km, 26 of them in 1,078 stops, each getting its own transition. But
+Santiago to Buenos Aires is *one* journey, and the trail records it as Santiago,
+a stop at Mostazal on the way out, two stops on the edge of the Buenos Aires
+sprawl, then Buenos Aires — four stops, three long legs, three separate
+transitions. A direct flight filmed as three retreats and three descents,
+including a pull-back to somewhere in the province that I had never been to.
+
+The unit of travel is not the leg. It is **the gap between one stay and the
+next**. The stops inside a gap are things seen on the way, not places the film
+should stop at, so they are drawn as the line crosses — which is exactly what
+they are.
+
+Which leaves the question of what counts as a stay, and the clustering alone
+gets it wrong. Melipilla is ten stops and Pucón is ten stops; the first is a
+burst of photographs taken while driving through a town, the second is three
+days. Nothing in the count separates them — but the **span** does, by two and a
+half orders of magnitude: four minutes against fifty-seven hours. So a stay has
+to have lasted three hours, which drops Melipilla and a thirty-eight-minute stop
+in Viña del Mar. The second of those also fixed something I had not set out to
+fix: that stop was turning a direct flight to Buenos Aires into a journey that
+went there by way of the coast.
+
+And then one more collapse, which was the last thing I understood and should
+have been the first. Eighteen stays still meant the camera closed on Santiago,
+opened for the run to Las Cruces, closed on Las Cruces, opened for Viña del Mar,
+closed, opened to come back — seven zoom cycles for central Chile inside a
+two-minute film, each correct alone and exhausting in a row. But a trip to the
+coast is not a journey to somewhere else. It is a Saturday. Santiago, Cartagena,
+Las Cruces and Viña del Mar are a hundred kilometres apart and are one piece of
+ground, and a film that re-establishes each of them narrates something the
+geography already said.
+
+So stays within 150 km of each other are one **region** — 18 stays in 7 regions,
+visited 11 times, with 10 journeys between them — and a region gets **one
+framing, held perfectly still**, for as long as the trail is inside it. The dot
+runs to the coast and back with the camera not moving at all. The grouping is
+geographic rather than chronological, so every return to central Chile lands in
+the same shot: March in Cartagena is framed exactly as December in Santiago.
+Names still come up as the trail crosses from one town to the next, which costs
+no camera movement. The price is that Santiago never reaches street level, and a
+camera that holds still is worth more than the street grid.
+Moving the camera between two framings is where the interesting failure was.
+Easing it exponentially — each frame, a fixed fraction of the way to the
+target — is the obvious approach and it has a flaw that is easy to miss: **an
+exponential approach takes the same time whatever the distance**, since covering
+90% of the gap costs `ln(0.1) / ln(1 − k)` frames and `k` is the only term in
+it. So the hop to Valparaíso, three zoom levels, was given exactly as long as
+the flight to São Paulo, which is eight. One crawled; the other was still moving
+when it ran out of frames.
+
+The fix is not a better constant, it is to solve for the path — and that is a
+solved problem: van Wijk and Nuij, *Smooth and efficient zooming and panning*
+(IEEE InfoVis 2003). Treat the camera as a point in three dimensions, two of
+position and one of view width; give that space a metric in which a step feels
+the same to a viewer whether it pans or zooms; the best transition is the
+shortest path under it. Two things fall out. The path **zooms out on its own**
+when the framings are far apart, because at a wider view the same screen motion
+covers more ground — so the continental shot of the flight to Brazil is not a
+rule anyone wrote, it is what the solution does when the distance is large. And
+it yields a path length in units where perceived speed is constant, so making
+each transition's duration proportional to that length puts every move in the
+film at the same apparent rate: the hop to Valparaíso and the flight to Brazil
+are the same film, at different lengths, and neither was tuned.
+
+Where I do override the optimal path is the one place it optimises for the wrong
+thing. Left alone it pulls back by whatever is **cheapest**, and over a hundred
+kilometres that is not much — Santiago to Las Cruces was opening out to a view
+87 km wide for a journey of 99, so the two ends were never once in the same
+frame. The map slid, and you could not see where you had gone. So every journey
+is now shown whole before it is entered: the camera pulls back until both ends
+and the line between them are on screen together, holds there for a beat, and
+only then comes in. It costs a second and it is the entire point of the shot.
+The same rule covers the flight to Brazil without a special case, because the
+framing is computed from the two ends either way.
+
+Two more rules are mine rather than the mathematics'. **The trail does not
+advance while the camera is coming down** — the line is drawn as it pulls back,
+so the whole journey is visible at the widest moment and the descent happens
+with nothing else moving. And **a stay has a floor and a ceiling**: Pucón left ten
+stops in the data against São Paulo's two hundred and eleven, so at a frame per
+stop three days there went by in two thirds of a second while São Paulo ran for
+fifteen. A short stay is not padded with a frozen frame — its stops are spread
+out and it plays in slow motion; a long one skips stops instead, which costs
+nothing visible, since the line is drawn from the whole trail up to the current
+index and a stop that loses its own frame is still on the map, just sooner.
+Screen time follows having been somewhere, not how often the phone logged it. When the trail reaches a city the name comes up over the map
+and fades out a couple of seconds after it lands.
+
+```{=html}
+<figure class="proj-video">
+  <video controls preload="metadata" playsinline loop width="900"
+         aria-label="Animated trail of a year of visits">
+    <source src="journey.mp4" type="video/mp4">
+    Your browser cannot play this video. The same animation is the Journey
+    layer on the map above.
+  </video>
+  <figcaption>1,078 stops in the order they happened, 1 January to 25 December
+  2026 — 1,709 frames at 15 fps, of which 700 are the journeys between regions.
+  The regions, the visits and the journeys all come from the trail itself, with
+  no list of cities anywhere in the code: a sixth of the film is wide enough to
+  hold a country, and for most of the rest the camera does not move at
+  all.</figcaption>
+</figure>
+```
+
+## What this does not show
+
+This is the part that matters, and the reason I would not put a number from this
+page in a paper.
+
+**The window is one year, not a life.** 1 January to 25 December 2026. Google
+moved Timeline onto the device in 2024 and Takeout no longer returns it, so the
+phone export covers only the handset that produced it — from 13 September. The
+photographs carry the other nine months. Everything before 2026 is on an older
+handset or gone, and the two sources do not describe the year evenly: January and
+February are dense with photographs, November and December are Timeline alone.
+
+**Dwell times are inferred, and they are generous.** Google ends a visit when it
+next detects movement, so a phone sitting still overnight charges the whole
+night to whatever is nearest. Uncapped, this data claimed 182 hours in one
+restaurant and 105 in a pharmacy. Each stay is therefore capped at 8 hours —
+**39 of the 89 visits that carry a measured dwell hit that cap**, which is itself
+the finding: most long "visits" are not visits. The 996 photo-derived visits
+carry no measured dwell at all. Their duration is the span from a session's first
+shot to its last, which is a floor, not a stay.
+
+**The type is the nearest plausible POI, not a receipt.** An 80 m radius in a
+dense block catches the shop next door. A point labelled *Bank* may be the
+building that houses one. Where the match looked wrong I corrected it by hand in
+`types.csv`; the rest stands as the algorithm left it.
+
+**Counting places is not counting time.** The bars count distinct places, so a
+bar I visit weekly weighs the same as one I entered once. Visits and hours are
+in the table instead.
+
+**Selection bias runs through all of it.** The phone records where the phone
+goes, with the battery alive and location on. The photographs record what was
+worth photographing, which is a second bias on top of the first: a long dull
+afternoon leaves no trace, a short pretty one leaves forty points. Absence here
+is not evidence of absence.
+
+::: {.proj-foot}
+Code and the ingest script:
+[github.com/EmilioRecartZapata/EmilioRecartZapata.github.io/tree/main/projects/places](https://github.com/EmilioRecartZapata/EmilioRecartZapata.github.io/tree/main/projects/places)
+:::
+
+```{=html}
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="https://unpkg.com/leaflet.heat@0.2.0/dist/leaflet-heat.js"></script>
+<script src="map.js"></script>
+```

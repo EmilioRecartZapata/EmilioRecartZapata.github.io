@@ -1,0 +1,5 @@
+# Circles scrubbed from places.json and from the trail before anything is
+# written. One per line. Copy this file to redact.csv and put your own in it.
+# Use a radius wide enough that the centre is not recoverable from the hole.
+lat,lng,radius_km
+-33.4400000,-70.6500000,0.5

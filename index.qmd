@@ -1,6 +1,6 @@
 ---
 pagetitle: "Psychologist & Social Neuroscience Researcher"
-description: "Psychologist and PhD candidate in Social Neuroscience and Cognition, working on consciousness, decision-making and the neural bases of social cognition."
+description: "Psychologist and PhD student in Social Neuroscience and Cognition, working on consciousness, decision-making and the neural bases of social cognition."
 ---
 
 ::: {.hero}
@@ -10,7 +10,7 @@ description: "Psychologist and PhD candidate in Social Neuroscience and Cognitio
 # Emilio Recart
 
 ::: {.role}
-Psychologist · PhD candidate in Social Neuroscience and Cognition
+Psychologist · PhD student in Social Neuroscience and Cognition
 :::
 
 ::: {.standfirst}
@@ -20,7 +20,7 @@ connect what the brain does with what experience is like.
 :::
 
 ::: {.affils}
-- **PhD candidate**, Social Neuroscience and Cognition — Universidad Adolfo Ibáñez, Chile
+- **PhD student**, Social Neuroscience and Cognition — Universidad Adolfo Ibáñez, Chile
 - **Research assistant (2019–2024)**, Consciousness Laboratory, IFIByNE — CONICET, Buenos Aires
 - **Lecturer**, Research Methodology and General Psychology — UBA · Universidad Maimónides
 :::
@@ -82,6 +82,46 @@ Spanish-language NLP for political and affective text.
 ## Selected publications
 
 ::: {.pub}
+[2026]{.pub-year}
+
+::: {.pub-title}
+[Empathy and compassion are comparable between individuals with cervical spinal cord injury and controls, but their association with interoceptive sensibility differs](https://www.nature.com/articles/s41598-026-78229-3)
+:::
+
+::: {.pub-authors}
+Zepeda Vergara, A., Blanco-Madariaga, K., **Recart, E.**, Baquedano-Larraín, C., & Martínez-Pernía, D.
+:::
+
+::: {.pub-venue}
+Scientific Reports, article 78229
+:::
+
+::: {.pub-links}
+[Article →](https://www.nature.com/articles/s41598-026-78229-3)
+:::
+:::
+
+::: {.pub}
+[2025]{.pub-year}
+
+::: {.pub-title}
+[Role of ideology and the media in promoting familiarity and trust in political decisions: the case of Argentina's 2019 elections](https://www.frontiersin.org/journals/social-psychology/articles/10.3389/frsps.2025.1448677/full)
+:::
+
+::: {.pub-authors}
+**Recart Zapata, E.**, Alves Salgueiro, T., & Fernández Larrosa, P. N.
+:::
+
+::: {.pub-venue}
+Frontiers in Social Psychology, 3, 1448677
+:::
+
+::: {.pub-links}
+[Article →](https://www.frontiersin.org/journals/social-psychology/articles/10.3389/frsps.2025.1448677/full)
+:::
+:::
+
+::: {.pub}
 [2022]{.pub-year}
 
 ::: {.pub-title}
@@ -98,26 +138,6 @@ Scientific Reports, 12(1), 17867
 
 ::: {.pub-links}
 [Article →](https://www.nature.com/articles/s41598-022-22707-x)
-:::
-:::
-
-::: {.pub}
-[2023]{.pub-year}
-
-::: {.pub-title}
-[A Spanish dataset for Targeted Sentiment Analysis of political headlines](https://publicaciones.sadio.org.ar/index.php/EJS/article/view/467)
-:::
-
-::: {.pub-authors}
-Pérez, J. M., **Recart Zapata, E.**, Alves Salgueiro, T., Furman, D., & Fernández Larrosa, P. N.
-:::
-
-::: {.pub-venue}
-Electronic Journal of SADIO (EJS), 22(1), 53–66
-:::
-
-::: {.pub-links}
-[Article →](https://publicaciones.sadio.org.ar/index.php/EJS/article/view/467)
 :::
 :::
 
