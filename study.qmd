@@ -5,10 +5,12 @@ description: "Online studies currently recruiting. Enter the access code you wer
 ---
 
 ::: {.panel}
-**Temporal Experience Tracing (TET).** You watch a short video, answer a few
-questions about what you felt, and then trace how the intensity of that feeling
-changed over time. It takes about 10 minutes and works on a phone, a tablet or a
-computer. Participation is anonymous and voluntary.
+**Temporal Experience Tracing (TET).** You watch five short clips, about fifteen
+seconds each, separated by a fixation cross. Then you choose the one that felt
+most intense to you, answer a few questions about it, and trace with your finger
+how the intensity of that feeling changed second by second. It takes about ten
+minutes and works on a phone, a tablet or a computer. Participation is anonymous
+and voluntary.
 :::
 
 ## Open the study
@@ -21,9 +23,11 @@ Enter the access code you received by email or from the research team.
 ::: {.gate-notes}
 ### Before you start
 
-- Use **headphones** if you can, and a quiet place where you will not be interrupted.
-- The video contains **emotionally negative content**. You can stop at any moment
-  by closing the window, with no consequence.
+- Find a **quiet place** where you will not be interrupted. The clips have no sound,
+  so headphones are not needed.
+- The clips show **emotionally negative content** — accidents and falls. You can
+  stop at any moment by closing the window, with no consequence.
+- Watch all five before choosing: you only trace the one you pick.
 - Do not reload the page once you have begun: the session would start over.
 - You will be asked for informed consent on the first screen.
 
