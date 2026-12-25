@@ -278,8 +278,9 @@ and fades out a couple of seconds after it lands.
   2026 — 1,709 frames at 15 fps, of which 700 are the journeys between regions.
   The regions, the visits and the journeys all come from the trail itself, with
   no list of cities anywhere in the code: a sixth of the film is wide enough to
-  hold a country, and for most of the rest the camera does not move at
-  all.</figcaption>
+  hold a country, and for most of the rest the camera does not move at all.
+  There is also a <a href="journey-short.mp4">one-minute cut</a>, which is the
+  same film with six pacing constants changed and no rule touched.</figcaption>
 </figure>
 ```
 

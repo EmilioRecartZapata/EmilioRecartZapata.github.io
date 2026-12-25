@@ -16,6 +16,7 @@ project:
     - "projects/places/places.json"
     - "projects/places/map.js"
     - "projects/places/journey.mp4"
+    - "projects/places/journey-short.mp4"
 
 website:
   title: "Emilio Recart"
