@@ -2,6 +2,9 @@
 title: "Curriculum Vitae"
 pagetitle: "CV"
 description: "Academic curriculum vitae: education, research positions, teaching and skills."
+include-in-header:
+  - text: |
+      <meta name="robots" content="noindex, nofollow">
 ---
 
 ::: {.linkrow}

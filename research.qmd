@@ -1,23 +1,46 @@
 ---
 title: "Research"
 pagetitle: "Research"
-description: "Consciousness, complex decision-making, empathy and neurophenomenology: research lines, labs and projects."
+description: "Computational neurophenomenology: machine-learning models of the subjective experience of pain and of empathy for it. Research lines, labs and projects."
 ---
 
-My work sits between two questions that are usually asked separately: **what
-makes a decision conscious**, and **what happens in the body when the decision
-is about another person**. The first comes from the study of priming,
-top-down modulation and complexity in neural signal. The second comes from
-social neuroscience — mu suppression, evoked potentials, cardiac response.
-Neurophenomenology is how I try to hold them together, by treating careful
-first-person description as data rather than as anecdote.
+My work is in **computational neurophenomenology**: using computational models
+to get at the subjective experience of pain. The problem it takes seriously is
+an old one. Careful first-person description — what an experience was actually
+like, moment by moment — has always been treated as either unusable or as
+decoration beside the physiology. I want it to be a quantity: something a model
+is asked to predict, and can be wrong about.
+
+My doctoral thesis builds machine-learning models that take **multimodal
+predictors** — EEG, cardiac signal, behaviour — and predict the
+**phenomenological structures of empathy for another person's pain**. The
+earlier work below, on priming and complex decisions, is where the methods came
+from rather than where the questions are now.
 
 ## Research lines
 
+### Predicting phenomenological structure from multimodal signal
+
+The thesis. Micro-phenomenological interviews are coded into explicit
+structures, with inter-rater reliability on the coding, and those structures
+become the target variable. EEG, cardiac measures and behavioural responses
+become the predictors, and the model is scored on held-out participants rather
+than on fit.
+
+The point of framing it this way is that it can fail honestly. If the
+phenomenological structure of empathy for pain is not recoverable from the
+signal, a prediction model says so; a correlation reported beside a quote does
+not.
+
+::: {.tags}
+[Machine learning]{.tag} [Multimodal]{.tag} [Micro-phenomenology]{.tag} [EEG]{.tag} [HRV]{.tag} [Cross-validation]{.tag}
+:::
+
 ### Implicit and explicit modulation of complex decisions
 
-Complex decisions have mostly been studied from economic and moral angles. With
-the Consciousness Laboratory at IFIByNE–CONICET I worked on a political one:
+Earlier work, 2019–2024, and no longer an active line. Complex decisions had
+mostly been studied from economic and moral angles. With the Consciousness
+Laboratory at IFIByNE–CONICET I worked on a political one:
 whether social-context variables can prime a complex choice, and whether
 top-down processes block that susceptibility.
 
@@ -35,7 +58,7 @@ result.
 
 ### Mu suppression, empathy and the body of the observer
 
-Current doctoral work. Suppression of the mu rhythm (8–13 Hz) over
+Where the predictors come from. Suppression of the mu rhythm (8–13 Hz) over
 sensorimotor cortex is one of the few non-invasive windows onto how an
 observer's motor system resonates with what someone else is going through.
 
@@ -52,7 +75,7 @@ response and the cortical response tell the same story.
 
 ### Neurophenomenology of another's pain
 
-The methodological heart of the thesis. Micro-phenomenological interviews
+The methodological ground the thesis stands on. Micro-phenomenological interviews
 produce fine-grained descriptions of how an experience unfolded — its moments,
 its felt quality, where attention was. The problem has always been what to do
 with them quantitatively.
@@ -90,8 +113,9 @@ materially helps the task. The data and models are public.
 Universidad Adolfo Ibáñez, Chile · 2025 – present
 :::
 
-Doctoral research on embodied and enactive approaches to social cognition,
-combining EEG, ECG and first-person methods. I also build the lab's internal
+Doctoral research on computational neurophenomenology: modelling the
+experience of pain and of empathy for it, combining EEG, ECG and first-person
+methods. I also build the lab's internal
 research infrastructure: reproducible analysis pipelines and a portal that lets
 the team explore its own datasets.
 :::

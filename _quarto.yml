@@ -20,7 +20,7 @@ project:
 
 website:
   title: "Emilio Recart"
-  description: "Psychologist and PhD student in Social Neuroscience and Cognition. Consciousness, decision-making and the neural bases of social cognition."
+  description: "Psychologist and PhD student in Social Neuroscience and Cognition. Computational neurophenomenology: modelling the subjective experience of pain and empathy for it."
   site-url: "https://emiliorecartzapata.github.io"
   favicon: images/favicon.svg
   open-graph: true
@@ -39,12 +39,14 @@ website:
         href: publications.qmd
       - text: "Teaching"
         href: teaching.qmd
-      - text: "CV"
-        href: cv.qmd
       - text: "Participate"
         href: study.qmd
-      - text: "Projects"
-        href: projects.qmd
+      # CV and Projects are built and reachable by URL, but unlisted while they
+      # are still being polished. Put them back here when they are ready.
+      # - text: "CV"
+      #   href: cv.qmd
+      # - text: "Projects"
+      #   href: projects.qmd
     right:
       - icon: mortarboard-fill
         href: "https://scholar.google.com/citations?user=3l2l_CUAAAAJ&hl=en"

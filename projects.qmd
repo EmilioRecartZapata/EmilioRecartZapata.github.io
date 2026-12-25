@@ -11,6 +11,9 @@ listing:
   filter-ui: false
   sort-ui: false
   page-size: 30
+include-in-header:
+  - text: |
+      <meta name="robots" content="noindex, nofollow">
 ---
 
 Work that does not belong in a paper. Each of these is a small analysis I built

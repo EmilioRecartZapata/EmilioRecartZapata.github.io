@@ -4,6 +4,9 @@ pagetitle: "Where I actually go · Project"
 description: "A year of my own location history — phone timeline plus the coordinates inside 3,251 photographs — cleaned, reverse-geocoded against OpenStreetMap and mapped."
 date: "2026-12-25"
 categories: [Python, Geospatial, Leaflet, OpenStreetMap, Personal data, Jupyter]
+include-in-header:
+  - text: |
+      <meta name="robots" content="noindex, nofollow">
 ---
 
 ```{=html}

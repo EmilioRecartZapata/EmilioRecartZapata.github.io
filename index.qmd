@@ -1,6 +1,6 @@
 ---
-pagetitle: "Psychologist & Social Neuroscience Researcher"
-description: "Psychologist and PhD student in Social Neuroscience and Cognition, working on consciousness, decision-making and the neural bases of social cognition."
+pagetitle: "Psychologist & Computational Neurophenomenology Researcher"
+description: "Psychologist and PhD student in Social Neuroscience and Cognition, working on computational neurophenomenology: machine-learning models of the subjective experience of pain and of empathy for it."
 ---
 
 ::: {.hero}
@@ -14,15 +14,17 @@ Psychologist · PhD student in Social Neuroscience and Cognition
 :::
 
 ::: {.standfirst}
-I study how conscious and unconscious processes shape the decisions people make
-about others — using EEG, behavioural experiments and first-person methods to
-connect what the brain does with what experience is like.
+I work on **computational neurophenomenology**: using computational models to
+get at the subjective experience of pain. My doctoral thesis builds
+machine-learning models that take multimodal predictors — EEG, cardiac signal,
+behaviour — and predict the phenomenological structures of empathy for another
+person's pain.
 :::
 
 ::: {.affils}
 - **PhD student**, Social Neuroscience and Cognition — Universidad Adolfo Ibáñez, Chile
 - **Research assistant (2019–2024)**, Consciousness Laboratory, IFIByNE — CONICET, Buenos Aires
-- **Lecturer**, Research Methodology and General Psychology — UBA · Universidad Maimónides
+- **Lecturer (2026)**, Motivation and Emotion — Universidad Adolfo Ibáñez, Santiago and Viña del Mar
 :::
 
 ::: {.linkrow}
@@ -45,10 +47,10 @@ connect what the brain does with what experience is like.
 ::: {.card-topic}
 [01]{.num}
 
-### Consciousness and decision-making
+### Computational neurophenomenology
 
-How implicit and explicit processes modulate complex decisions, and what
-distinguishes conscious from unconscious processing in the signal.
+Models that treat first-person description as something to predict, so the
+structure of an experience becomes a quantity rather than a commentary.
 :::
 
 ::: {.card-topic}
@@ -72,10 +74,10 @@ first-person description constrains the analysis instead of decorating it.
 ::: {.card-topic}
 [04]{.num}
 
-### Computational methods
+### Multimodal prediction
 
-Machine learning on EEG, complexity measures such as entropy, and
-Spanish-language NLP for political and affective text.
+Machine learning across EEG, cardiac signal and behaviour at once, with
+complexity measures such as entropy among the features.
 :::
 :::
 
@@ -143,20 +145,21 @@ Scientific Reports, 12(1), 17867
 
 [See all publications, posters and talks →](publications.qmd)
 
-## Currently
+## The thesis
 
-I am based at the **Empirical 5E Lab**, where my doctoral work extends this line
-into neurophenomenology: how the experience of witnessing another person's pain
-registers in EEG and cardiac signal at the same time as it is described in a
-micro-phenomenological interview.
+I am based at the **Empirical 5E Lab**. The doctoral work asks whether the
+structure of an experience can be predicted rather than only described: how
+witnessing another person's pain registers in EEG and cardiac signal at the same
+time as it is reported in a micro-phenomenological interview, and whether a
+model given both can recover the second from the first.
 
 Alongside the research I build the lab's analysis infrastructure — reproducible
 pipelines in R and Python, and tools that let the whole team read its own data
 without having to be the person who wrote the script.
 
 ::: {.panel}
-**Get in touch.** I am happy to hear from people working on consciousness,
-social cognition or first-person methods — and from students looking for
-supervision in quantitative methods.
+**Get in touch.** I am happy to hear from people working on computational
+modelling of experience, pain and empathy, or first-person methods — and from
+students looking for supervision in quantitative methods.
 [recart.emilioz@gmail.com](mailto:recart.emilioz@gmail.com)
 :::

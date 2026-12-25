@@ -1,12 +1,12 @@
 ---
 title: "Teaching"
 pagetitle: "Teaching"
-description: "Courses in research methodology, general psychology and quantitative methods."
+description: "Courses in motivation and emotion, research methodology and general psychology."
 ---
 
-I have taught research methodology and general psychology to undergraduate
-cohorts in Buenos Aires since 2018, and I supervise students learning
-quantitative methods. Most of what I teach comes down to one thing: a method is
+I have taught undergraduate psychology since 2018 — research methodology and
+general psychology in Buenos Aires, and most recently motivation and emotion in
+Chile — and I supervise students learning quantitative methods. Most of what I teach comes down to one thing: a method is
 only worth the question it was chosen to answer, and a statistic is only worth
 the reasoning you can give for it in plain language.
 
@@ -14,16 +14,16 @@ the reasoning you can give for it in plain language.
 
 ::: {.entries}
 ::: {.entry}
-[2021–]{.entry-year}
+[2026]{.entry-year}
 
 ::: {.entry-body}
-[Research Methodology]{.t}
-[Assistant lecturer · Faculty of Psychology, Universidad de Buenos Aires · Undergraduate]{.m}
+[Motivation and Emotion]{.t}
+[Lecturer · Universidad Adolfo Ibáñez, Santiago and Viña del Mar · Undergraduate]{.m}
 :::
 :::
 
 ::: {.entry}
-[2022–]{.entry-year}
+[2022–24]{.entry-year}
 
 ::: {.entry-body}
 [General Psychology I & II]{.t}
@@ -32,14 +32,13 @@ the reasoning you can give for it in plain language.
 :::
 
 ::: {.entry}
-[2018–]{.entry-year}
+[2021–24]{.entry-year}
 
 ::: {.entry-body}
-[Motivation and Emotion]{.t}
-[Assistant lecturer · Universidad Adolfo Ibáñez · Undergraduate]{.m}
+[Research Methodology]{.t}
+[Assistant lecturer · Faculty of Psychology, Universidad de Buenos Aires · Undergraduate]{.m}
 :::
-:::
-:::
+::::::
 
 ## Supervision and training
 
