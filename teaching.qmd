@@ -1,6 +1,6 @@
 ---
 title: "Teaching"
-pagetitle: "Teaching — Emilio Recart"
+pagetitle: "Teaching"
 description: "Courses in research methodology, general psychology and quantitative methods."
 ---
 

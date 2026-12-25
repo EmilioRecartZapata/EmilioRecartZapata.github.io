@@ -1,6 +1,6 @@
 ---
 title: "Curriculum Vitae"
-pagetitle: "CV — Emilio Recart"
+pagetitle: "CV"
 description: "Academic curriculum vitae: education, research positions, teaching and skills."
 ---
 

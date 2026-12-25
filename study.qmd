@@ -1,6 +1,6 @@
 ---
 title: "Participate in a study"
-pagetitle: "Participate — Emilio Recart"
+pagetitle: "Participate"
 description: "Online studies currently recruiting. Enter the access code you were given to begin."
 ---
 

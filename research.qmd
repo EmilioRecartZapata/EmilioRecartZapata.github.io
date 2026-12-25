@@ -1,6 +1,6 @@
 ---
 title: "Research"
-pagetitle: "Research — Emilio Recart"
+pagetitle: "Research"
 description: "Consciousness, complex decision-making, empathy and neurophenomenology: research lines, labs and projects."
 ---
 

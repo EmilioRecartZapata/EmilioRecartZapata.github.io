@@ -1,5 +1,5 @@
 ---
-pagetitle: "Emilio Recart — Psychologist & Social Neuroscience Researcher"
+pagetitle: "Psychologist & Social Neuroscience Researcher"
 description: "Psychologist and PhD candidate in Social Neuroscience and Cognition, working on consciousness, decision-making and the neural bases of social cognition."
 ---
 

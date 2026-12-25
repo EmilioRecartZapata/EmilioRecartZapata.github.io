@@ -1,6 +1,6 @@
 ---
 title: "Publications"
-pagetitle: "Publications — Emilio Recart"
+pagetitle: "Publications"
 description: "Peer-reviewed articles, posters and conference presentations."
 ---
 
