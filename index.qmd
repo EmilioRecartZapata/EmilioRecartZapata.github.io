@@ -37,7 +37,7 @@ person's pain.
 :::
 
 ::: {.portrait-wrap}
-![](images/emilio.jpg){.portrait fig-alt="Portrait of Emilio Recart"}
+![](images/emilio-2026.jpg){.portrait fig-alt="Portrait of Emilio Recart"}
 :::
 :::
 
