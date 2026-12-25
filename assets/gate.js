@@ -22,7 +22,10 @@
   const CONFIG = {
     // Dirección de tu servidor JATOS, sin barra final.
     // Local para probar: 'http://localhost:9000'
-    jatosBase: 'https://TU-SERVIDOR-JATOS',
+    // TEMPORAL: tunel de prueba hacia el JATOS del computador de Emilio.
+    // Muere al cerrar el tunel. Para produccion, pon aqui tu servidor JATOS
+    // definitivo (p. ej. https://jatos.mindprobe.eu) y vuelve a publicar.
+    jatosBase: 'https://reform-enable-consider-potentially.trycloudflare.com',
 
     mode: 'token',          // 'token' (seguro) | 'shared' (cómodo)
 
@@ -85,7 +88,7 @@
   form.addEventListener('submit', (e) => {
     e.preventDefault();
 
-    if (CONFIG.jatosBase.includes('TU-SERVIDOR-JATOS')) {
+    if (CONFIG.jatosBase.includes('TU-SERVIDOR-JATOS') || !CONFIG.jatosBase.startsWith('http')) {
       fail('This study is not open yet. Please check back, or write to the address below.');
       return;
     }
