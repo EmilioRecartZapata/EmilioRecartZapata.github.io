@@ -41,19 +41,6 @@ the reasoning you can give for it in plain language.
 :::
 :::
 
-## Graduate teaching
-
-::: {.entries}
-::: {.entry}
-[2026]{.entry-year}
-
-::: {.entry-body}
-[Cognitive and Social Neuroscience — syllabus design]{.t}
-[Master's programme · Universidad Adolfo Ibáñez · Restructured eight-session course]{.m}
-:::
-:::
-:::
-
 ## Supervision and training
 
 I train undergraduates in quantitative methods, statistical reasoning and
