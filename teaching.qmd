@@ -36,7 +36,7 @@ the reasoning you can give for it in plain language.
 
 ::: {.entry-body}
 [Motivation and Emotion]{.t}
-[Assistant lecturer · Undergraduate]{.m}
+[Assistant lecturer · Universidad Adolfo Ibáñez · Undergraduate]{.m}
 :::
 :::
 :::
