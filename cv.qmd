@@ -1,0 +1,228 @@
+---
+title: "Curriculum Vitae"
+pagetitle: "CV — Emilio Recart"
+description: "Academic curriculum vitae: education, research positions, teaching and skills."
+---
+
+::: {.linkrow}
+[<i class="bi bi-file-earmark-pdf"></i> Download CV (English)](files/Recart_Emilio_ENG.pdf)
+[<i class="bi bi-file-earmark-pdf"></i> Descargar CV (Español)](files/Recart_Emilio_ESP.pdf)
+[<i class="bi bi-person-badge-fill"></i> ORCID](https://orcid.org/0000-0001-5210-3894)
+[<i class="bi bi-mortarboard-fill"></i> Google Scholar](https://scholar.google.com/citations?user=3l2l_CUAAAAJ&hl=en)
+:::
+
+## Education
+
+::: {.timeline}
+::: {.tl-item}
+[2025 – present]{.tl-when}
+
+::: {.tl-what}
+PhD candidate, Social Neuroscience and Cognition
+:::
+
+::: {.tl-where}
+Universidad Adolfo Ibáñez, Chile
+:::
+
+::: {.tl-detail}
+Doctoral research on mu suppression, empathy and the neurophenomenology of
+witnessing another person's pain.
+:::
+:::
+
+::: {.tl-item}
+[2023 – 2025]{.tl-when}
+
+::: {.tl-what}
+Postgraduate Specialization, Data Science applied to Behavioral Sciences
+:::
+
+::: {.tl-where}
+Universidad de Buenos Aires
+:::
+:::
+
+::: {.tl-item}
+[2022]{.tl-when}
+
+::: {.tl-what}
+Computational Neuroscience
+:::
+
+::: {.tl-where}
+Neuromatch Academy
+:::
+:::
+
+::: {.tl-item}
+[2017 – 2021]{.tl-when}
+
+::: {.tl-what}
+Licenciatura in Psychology
+:::
+
+::: {.tl-where}
+Universidad de Buenos Aires
+:::
+
+::: {.tl-detail}
+Graduated 2021 · GPA 8.21
+:::
+:::
+:::
+
+## Research positions
+
+::: {.timeline}
+::: {.tl-item}
+[2025 – present]{.tl-when}
+
+::: {.tl-what}
+Doctoral researcher
+:::
+
+::: {.tl-where}
+Empirical 5E Lab, Universidad Adolfo Ibáñez, Chile
+:::
+
+::: {.tl-detail}
+EEG and cardiac measures of empathic response; micro-phenomenological
+interviewing; design and maintenance of the lab's reproducible analysis
+infrastructure.
+:::
+:::
+
+::: {.tl-item}
+[2019 – 2024]{.tl-when}
+
+::: {.tl-what}
+Research Assistant (Data Science)
+:::
+
+::: {.tl-where}
+Consciousness Laboratory, IFIByNE — CONICET, Buenos Aires
+:::
+
+::: {.tl-detail}
+Machine-learning methods for behavioural data in complex decision-making
+studies. Spanish-language NLP pipelines for targeted sentiment analysis,
+including annotation guidelines and an inter-rater reliability protocol.
+Multivariate statistics, experimental design and data collection.
+:::
+:::
+:::
+
+## Teaching
+
+::: {.timeline}
+::: {.tl-item}
+[2021 – present]{.tl-when}
+
+::: {.tl-what}
+Assistant Lecturer, Research Methodology
+:::
+
+::: {.tl-where}
+Faculty of Psychology, Universidad de Buenos Aires
+:::
+:::
+
+::: {.tl-item}
+[2022 – present]{.tl-when}
+
+::: {.tl-what}
+Assistant Lecturer, General Psychology I & II
+:::
+
+::: {.tl-where}
+Faculty of Social Sciences, Universidad Maimónides
+:::
+:::
+
+::: {.tl-item}
+[2018 – present]{.tl-when}
+
+::: {.tl-what}
+Assistant Lecturer, Motivation and Emotion
+:::
+
+::: {.tl-where}
+Universidad de Buenos Aires · Universidad Maimónides · Universidad Adolfo Ibáñez
+:::
+:::
+:::
+
+[Full teaching detail →](teaching.qmd)
+
+## Publications
+
+Three peer-reviewed articles, five posters and ten conference presentations.
+
+[See the full list →](publications.qmd)
+
+## Skills
+
+**Analysis** · Mixed-effects models, repeated-measures and multivariate
+statistics, psychometrics, experimental design, signal processing, qualitative
+coding with reliability
+
+**Languages & tools** · R (`lme4`/`lmerTest`, `tidyverse`, Quarto), Python
+(MNE, NeuroKit2, specparam, scikit-learn, pandas, NumPy), SQL, Git, EEGLAB,
+ERPLAB
+
+**Methods** · EEG (ERP, time–frequency, spectral parameterisation), ECG and
+HRV, micro-phenomenological interviewing, NLP and annotation design
+
+**Languages** · Spanish (native), English (professional)
+
+## Industry experience {#industry}
+
+::: {.panel}
+An annex to the academic record — applied data science work carried out
+alongside the research. A separate industry CV is available on request.
+:::
+
+::: {.timeline}
+::: {.tl-item}
+[2023 – 2025]{.tl-when}
+
+::: {.tl-what}
+Data Scientist
+:::
+
+::: {.tl-where}
+Clostech, Buenos Aires (remote)
+:::
+
+::: {.tl-detail}
+Machine-learning and deep-learning models for apparel detection,
+classification and prediction.
+:::
+:::
+
+::: {.tl-item}
+[2023 – 2024]{.tl-when}
+
+::: {.tl-what}
+Data Analyst
+:::
+
+::: {.tl-where}
+Cameron Partners, Buenos Aires (remote)
+:::
+
+::: {.tl-detail}
+Descriptive-visualization strategy for national tax datasets of Chile's
+Servicio de Impuestos Internos, built in Python and Seaborn for non-technical
+stakeholders.
+:::
+:::
+:::
+
+## Contact
+
+Buenos Aires, Argentina ·
+[recart.emilioz@gmail.com](mailto:recart.emilioz@gmail.com) ·
+[LinkedIn](https://www.linkedin.com/in/recartemilio) ·
+[GitHub](https://github.com/EmilioRecartZapata)

@@ -1,0 +1,149 @@
+---
+title: "Research"
+pagetitle: "Research — Emilio Recart"
+description: "Consciousness, complex decision-making, empathy and neurophenomenology: research lines, labs and projects."
+---
+
+My work sits between two questions that are usually asked separately: **what
+makes a decision conscious**, and **what happens in the body when the decision
+is about another person**. The first comes from the study of priming,
+top-down modulation and complexity in neural signal. The second comes from
+social neuroscience — mu suppression, evoked potentials, cardiac response.
+Neurophenomenology is how I try to hold them together, by treating careful
+first-person description as data rather than as anecdote.
+
+## Research lines
+
+### Implicit and explicit modulation of complex decisions
+
+Complex decisions have mostly been studied from economic and moral angles. With
+the Consciousness Laboratory at IFIByNE–CONICET I worked on a political one:
+whether social-context variables can prime a complex choice, and whether
+top-down processes block that susceptibility.
+
+In online experiments, the most frequently repeated face was chosen more often
+when the task was left unspecified — and that advantage disappeared when
+participants were told the task mattered. We then took the question into the
+field during the 2019 Argentine presidential election, combining surveys
+(n = 3,673) with an analysis of how often each candidate was mentioned in the
+news. Familiarity and trust tracked both media frequency and the eventual
+result.
+
+::: {.tags}
+[EEG]{.tag} [Priming]{.tag} [Dual-process theory]{.tag} [Political cognition]{.tag}
+:::
+
+### Mu suppression, empathy and the body of the observer
+
+Current doctoral work. Suppression of the mu rhythm (8–13 Hz) over
+sensorimotor cortex is one of the few non-invasive windows onto how an
+observer's motor system resonates with what someone else is going through.
+
+I am looking at how that suppression varies with the valence of what is
+observed, and how it behaves in participants with and without brain injury —
+estimating alpha peaks with spectral parameterisation rather than raw band
+power, so that periodic activity is not confounded with aperiodic background.
+A parallel strand pairs it with cardiac variability: whether the heart's
+response and the cortical response tell the same story.
+
+::: {.tags}
+[Mu rhythm]{.tag} [specparam]{.tag} [ERP]{.tag} [HRV]{.tag} [Mixed models]{.tag}
+:::
+
+### Neurophenomenology of another's pain
+
+The methodological heart of the thesis. Micro-phenomenological interviews
+produce fine-grained descriptions of how an experience unfolded — its moments,
+its felt quality, where attention was. The problem has always been what to do
+with them quantitatively.
+
+The approach here is to build a coded matrix from the interviews, with explicit
+inter-rater reliability, and then use those categories to partition the
+physiological signal — so that the phenomenological structure constrains the
+EEG analysis instead of being reported beside it.
+
+::: {.tags}
+[Micro-phenomenology]{.tag} [Qualitative coding]{.tag} [Inter-rater reliability]{.tag}
+:::
+
+### Natural language processing for affective and political text
+
+A computational line that grew out of the election study. We built a
+Spanish-language dataset for **targeted** sentiment analysis — 1,976 news
+headlines from major Argentine outlets, annotated at the level of the
+candidate mentioned rather than the headline as a whole, with published
+annotation guidelines and a reliability protocol.
+
+Experiments with pre-trained language models showed that target information
+materially helps the task. The data and models are public.
+
+::: {.tags}
+[NLP]{.tag} [Targeted sentiment analysis]{.tag} [Spanish]{.tag} [Transformers]{.tag}
+:::
+
+## Labs and affiliations
+
+::: {.lab}
+### Empirical 5E Lab
+
+::: {.lab-meta}
+Universidad Adolfo Ibáñez, Chile · 2025 – present
+:::
+
+Doctoral research on embodied and enactive approaches to social cognition,
+combining EEG, ECG and first-person methods. I also build the lab's internal
+research infrastructure: reproducible analysis pipelines and a portal that lets
+the team explore its own datasets.
+:::
+
+::: {.lab}
+### Consciousness Laboratory — IFIByNE, CONICET
+
+::: {.lab-meta}
+Institute of Physiology, Molecular Biology and Neuroscience, Buenos Aires · 2019 – 2024
+:::
+
+Research assistant in data science. Machine-learning methods for behavioural
+data in complex decision-making studies, Spanish NLP pipelines, multivariate
+statistics, and support for experimental design and data collection.
+:::
+
+::: {.lab}
+### Neuroscience Laboratory — Universidad del Salvador
+
+::: {.lab-meta}
+Buenos Aires
+:::
+
+Collaboration on consciousness and decision-making studies.
+:::
+
+## Funded projects
+
+::: {.entries}
+::: {.entry}
+[2019–24]{.entry-year}
+
+::: {.entry-body}
+[Implicit and Explicit Modulations of Complex Decision-Making Processes and their Neural Bases]{.t}
+[Consciousness Laboratory, IFIByNE — CONICET]{.m}
+:::
+:::
+
+::: {.entry}
+[2018–19]{.entry-year}
+
+::: {.entry-body}
+[Effectiveness of Decision-Making in Psychological First Aid: volunteers in disaster situations, by coping strategy, decision style and personality]{.t}
+[Universidad de Buenos Aires]{.m}
+:::
+:::
+:::
+
+## Methods and tools
+
+I work mostly in **R** (mixed-effects models, `lmerTest`, Quarto reporting) and
+**Python** (MNE, NeuroKit2, specparam, scikit-learn, pandas), with EEGLAB and
+ERPLAB for preprocessing. I care about analyses that someone else can re-run:
+frozen results, versioned reports, and a plain-language summary next to every
+model.

@@ -1,0 +1,142 @@
+---
+pagetitle: "Emilio Recart — Psychologist & Social Neuroscience Researcher"
+description: "Psychologist and PhD candidate in Social Neuroscience and Cognition, working on consciousness, decision-making and the neural bases of social cognition."
+---
+
+::: {.hero}
+::: {.hero-text}
+[About]{.eyebrow}
+
+# Emilio Recart
+
+::: {.role}
+Psychologist · PhD candidate in Social Neuroscience and Cognition
+:::
+
+::: {.standfirst}
+I study how conscious and unconscious processes shape the decisions people make
+about others — using EEG, behavioural experiments and first-person methods to
+connect what the brain does with what experience is like.
+:::
+
+::: {.affils}
+- **PhD candidate**, Social Neuroscience and Cognition — Universidad Adolfo Ibáñez, Chile
+- **Research assistant (2019–2024)**, Consciousness Laboratory, IFIByNE — CONICET, Buenos Aires
+- **Lecturer**, Research Methodology and General Psychology — UBA · Universidad Maimónides
+:::
+
+::: {.linkrow}
+[<i class="bi bi-mortarboard-fill"></i> Google Scholar](https://scholar.google.com/citations?user=3l2l_CUAAAAJ&hl=en)
+[<i class="bi bi-person-badge-fill"></i> ORCID](https://orcid.org/0000-0001-5210-3894)
+[<i class="bi bi-journal-text"></i> ResearchGate](https://www.researchgate.net/profile/Emilio-Recart)
+[<i class="bi bi-github"></i> GitHub](https://github.com/EmilioRecartZapata)
+[<i class="bi bi-envelope-fill"></i> Email](mailto:recart.emilioz@gmail.com)
+:::
+:::
+
+::: {.portrait-wrap}
+![](images/emilio.jpg){.portrait fig-alt="Portrait of Emilio Recart"}
+:::
+:::
+
+## What I work on
+
+::: {.cards}
+::: {.card-topic}
+[01]{.num}
+
+### Consciousness and decision-making
+
+How implicit and explicit processes modulate complex decisions, and what
+distinguishes conscious from unconscious processing in the signal.
+:::
+
+::: {.card-topic}
+[02]{.num}
+
+### Social cognition and empathy
+
+Mu-rhythm suppression and evoked potentials as the body's response to another
+person's affect and pain.
+:::
+
+::: {.card-topic}
+[03]{.num}
+
+### Neurophenomenology
+
+Pairing micro-phenomenological interviews with physiological recording, so that
+first-person description constrains the analysis instead of decorating it.
+:::
+
+::: {.card-topic}
+[04]{.num}
+
+### Computational methods
+
+Machine learning on EEG, complexity measures such as entropy, and
+Spanish-language NLP for political and affective text.
+:::
+:::
+
+## Selected publications
+
+::: {.pub}
+[2022]{.pub-year}
+
+::: {.pub-title}
+[Top-down modulation impairs priming susceptibility in complex decision-making with social implications](https://www.nature.com/articles/s41598-022-22707-x)
+:::
+
+::: {.pub-authors}
+Bernal, F. A., Alves Salgueiro, T., Brzostowski, A., **Recart Zapata, E.**, Caramés, A., Pérez, J. M., … Fernández Larrosa, P. N.
+:::
+
+::: {.pub-venue}
+Scientific Reports, 12(1), 17867
+:::
+
+::: {.pub-links}
+[Article →](https://www.nature.com/articles/s41598-022-22707-x)
+:::
+:::
+
+::: {.pub}
+[2023]{.pub-year}
+
+::: {.pub-title}
+[A Spanish dataset for Targeted Sentiment Analysis of political headlines](https://publicaciones.sadio.org.ar/index.php/EJS/article/view/467)
+:::
+
+::: {.pub-authors}
+Pérez, J. M., **Recart Zapata, E.**, Alves Salgueiro, T., Furman, D., & Fernández Larrosa, P. N.
+:::
+
+::: {.pub-venue}
+Electronic Journal of SADIO (EJS), 22(1), 53–66
+:::
+
+::: {.pub-links}
+[Article →](https://publicaciones.sadio.org.ar/index.php/EJS/article/view/467)
+:::
+:::
+
+[See all publications, posters and talks →](publications.qmd)
+
+## Currently
+
+I am based at the **Empirical 5E Lab**, where my doctoral work extends this line
+into neurophenomenology: how the experience of witnessing another person's pain
+registers in EEG and cardiac signal at the same time as it is described in a
+micro-phenomenological interview.
+
+Alongside the research I build the lab's analysis infrastructure — reproducible
+pipelines in R and Python, and tools that let the whole team read its own data
+without having to be the person who wrote the script.
+
+::: {.panel}
+**Get in touch.** I am happy to hear from people working on consciousness,
+social cognition or first-person methods — and from students looking for
+supervision in quantitative methods.
+[recart.emilioz@gmail.com](mailto:recart.emilioz@gmail.com)
+:::

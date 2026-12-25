@@ -1,0 +1,75 @@
+---
+title: "Teaching"
+pagetitle: "Teaching — Emilio Recart"
+description: "Courses in research methodology, general psychology and quantitative methods."
+---
+
+I have taught research methodology and general psychology to undergraduate
+cohorts in Buenos Aires since 2018, and I supervise students learning
+quantitative methods. Most of what I teach comes down to one thing: a method is
+only worth the question it was chosen to answer, and a statistic is only worth
+the reasoning you can give for it in plain language.
+
+## Courses
+
+::: {.entries}
+::: {.entry}
+[2021–]{.entry-year}
+
+::: {.entry-body}
+[Research Methodology]{.t}
+[Assistant lecturer · Faculty of Psychology, Universidad de Buenos Aires · Undergraduate]{.m}
+:::
+:::
+
+::: {.entry}
+[2022–]{.entry-year}
+
+::: {.entry-body}
+[General Psychology I & II]{.t}
+[Assistant lecturer · Faculty of Social Sciences, Universidad Maimónides · Undergraduate]{.m}
+:::
+:::
+
+::: {.entry}
+[2018–]{.entry-year}
+
+::: {.entry-body}
+[Motivation and Emotion]{.t}
+[Assistant lecturer · Undergraduate]{.m}
+:::
+:::
+:::
+
+## Graduate teaching
+
+::: {.entries}
+::: {.entry}
+[2026]{.entry-year}
+
+::: {.entry-body}
+[Cognitive and Social Neuroscience — syllabus design]{.t}
+[Master's programme · Universidad Adolfo Ibáñez · Restructured eight-session course]{.m}
+:::
+:::
+:::
+
+## Supervision and training
+
+I train undergraduates in quantitative methods, statistical reasoning and
+research design — in practice, that usually means sitting with someone until
+their data makes sense to them.
+
+Topics I can supervise:
+
+- Experimental design for behavioural and psychophysiological studies
+- Mixed-effects models and repeated-measures designs in R
+- EEG preprocessing and time–frequency analysis
+- Qualitative coding with inter-rater reliability
+- Spanish-language NLP for research corpora
+
+::: {.panel}
+**Students:** if you are looking for supervision or a methods consultation,
+write to [recart.emilioz@gmail.com](mailto:recart.emilioz@gmail.com) with a
+paragraph on your question and what data you have (or plan to collect).
+:::

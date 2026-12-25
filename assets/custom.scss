@@ -1,0 +1,581 @@
+/*-- scss:defaults --*/
+
+// ── Typography ────────────────────────────────────────────────────────────
+// Source Serif 4 for headings (scholarly, warm), Inter for body (legible).
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap');
+
+// ── Palette ───────────────────────────────────────────────────────────────
+$paper:        #fcfbf9;   // warm off-white
+$paper-2:      #f5f2ed;   // sunken panels
+$ink:          #17191d;   // body text
+$ink-soft:     #5a5f68;   // secondary text
+$rule:         #e4e0d8;   // hairlines
+$accent:       #0f5c56;   // deep teal — links, marks
+$accent-soft:  #e2efed;   // teal wash
+$accent-deep:  #0a403c;
+$amber:        #9a6410;   // sparing second accent
+
+$body-bg:      $paper;
+$body-color:   $ink;
+$primary:      $accent;
+$link-color:   $accent;
+$link-hover-color: $accent-deep;
+$border-color: $rule;
+$text-muted:   $ink-soft;
+
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+$headings-font-family:   "Source Serif 4", Georgia, serif;
+$font-size-root:         17px;
+$headings-font-weight:   600;
+$headings-color:         $ink;
+$line-height-base:       1.68;
+
+$navbar-bg: rgba(252, 251, 249, .88);
+$navbar-fg: $ink;
+$navbar-hl: $accent;
+$footer-bg: $paper;
+$footer-fg: $ink-soft;
+$border-radius: 10px;
+
+/*-- scss:rules --*/
+
+// ── Base ──────────────────────────────────────────────────────────────────
+body {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+main.content {
+  padding-top: .5rem;
+  padding-bottom: 1rem;
+}
+
+// Comfortable measure for running prose only — components stay full width.
+main.content > p,
+main.content > section > p,
+main.content > section > ul,
+main.content > section > ol {
+  max-width: 68ch;
+}
+
+// Quarto wraps fenced-div content in <p>; those margins are controlled by the
+// component, not by Bootstrap's default paragraph spacing.
+.hero, .affils, .linkrow, .card-topic, .pub, .entry, .tl-item, .lab, .tags {
+  p { margin-bottom: 0; }
+}
+
+h1, h2, h3, h4 {
+  font-family: $headings-font-family;
+  letter-spacing: -0.015em;
+  line-height: 1.22;
+}
+
+h2 {
+  font-size: 1.62rem;
+  margin: 3.4rem 0 1.3rem;
+  padding-bottom: .55rem;
+  border-bottom: 1px solid $rule;
+}
+
+h3 {
+  font-size: 1.16rem;
+  margin: 2.1rem 0 .6rem;
+  font-weight: 600;
+}
+
+a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+// ── Navbar ────────────────────────────────────────────────────────────────
+.navbar {
+  border-bottom: 1px solid $rule;
+  backdrop-filter: saturate(140%) blur(10px);
+  padding-top: .3rem;
+  padding-bottom: .3rem;
+}
+
+.navbar-title {
+  font-family: $headings-font-family;
+  font-weight: 700;
+  font-size: 1.1rem;
+  letter-spacing: -0.01em;
+}
+
+.navbar .nav-link {
+  font-size: .92rem;
+  font-weight: 500;
+  color: $ink-soft !important;
+  &:hover, &.active { color: $accent !important; }
+}
+
+.navbar .navbar-nav .nav-link.active {
+  box-shadow: inset 0 -2px 0 $accent;
+}
+
+.navbar .bi {
+  font-size: 1.02rem;
+  color: $ink-soft;
+  &:hover { color: $accent; }
+}
+
+// ── Eyebrow label ─────────────────────────────────────────────────────────
+.eyebrow {
+  display: block;
+  font-family: $font-family-sans-serif;
+  font-size: .7rem;
+  font-weight: 600;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+  color: $accent;
+  margin-bottom: .75rem;
+}
+
+// ── Hero ──────────────────────────────────────────────────────────────────
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 268px;
+  gap: 3.2rem;
+  align-items: start;
+  margin: 2.2rem 0 1rem;
+
+  h1 {
+    font-size: clamp(2.3rem, 5vw, 3.1rem);
+    font-weight: 700;
+    margin: 0 0 .5rem;
+    letter-spacing: -0.028em;
+  }
+
+  .role {
+    font-family: $headings-font-family;
+    font-size: 1.22rem;
+    font-style: italic;
+    color: $accent;
+    margin: 0 0 1.1rem;
+  }
+
+  .standfirst {
+    font-size: 1.07rem;
+    color: $ink-soft;
+    max-width: 36rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .portrait {
+    width: 100%;
+    border-radius: 14px;
+    filter: grayscale(100%) contrast(1.04);
+    transition: filter .5s ease;
+    border: 1px solid $rule;
+    &:hover { filter: grayscale(0%); }
+  }
+}
+
+@media (max-width: 860px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 1.8rem;
+    .portrait-wrap { order: -1; max-width: 190px; }
+  }
+}
+
+// ── Affiliation strip ─────────────────────────────────────────────────────
+.affils {
+  margin: 0 0 1.6rem;
+  font-size: .95rem;
+
+  ul {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+    max-width: none;
+  }
+
+  li {
+    padding-left: 1.15rem;
+    position: relative;
+    margin-bottom: .34rem;
+    color: $ink-soft;
+    &::before {
+      content: "";
+      position: absolute;
+      left: 0; top: .72em;
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: $accent;
+      opacity: .55;
+    }
+    b, strong { color: $ink; font-weight: 600; }
+  }
+}
+
+// ── Link buttons ──────────────────────────────────────────────────────────
+.linkrow {
+  margin: 1.4rem 0 0;
+
+  p {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    max-width: none;
+  }
+}
+
+.linkrow a {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  padding: .42rem .85rem;
+  border: 1px solid $rule;
+  border-radius: 999px;
+  background: #fff;
+  font-size: .86rem;
+  font-weight: 500;
+  color: $ink-soft;
+  text-decoration: none;
+  transition: all .18s ease;
+
+  &:hover {
+    border-color: $accent;
+    color: $accent;
+    background: $accent-soft;
+    transform: translateY(-1px);
+  }
+}
+
+// ── Research interest cards ───────────────────────────────────────────────
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1rem;
+  margin: 1.6rem 0;
+}
+
+.card-topic {
+  padding: 1.25rem 1.3rem;
+  border: 1px solid $rule;
+  border-radius: 12px;
+  background: #fff;
+  transition: border-color .2s ease, transform .2s ease;
+
+  section { margin: 0; }
+
+  .num {
+    display: block;
+    margin-bottom: .1rem;
+    font-family: $font-family-monospace;
+    font-size: .72rem;
+    color: $accent;
+    opacity: .7;
+    letter-spacing: .08em;
+  }
+
+  h3 {
+    font-size: 1.04rem;
+    margin: .35rem 0 .45rem;
+  }
+
+  p {
+    font-size: .9rem;
+    color: $ink-soft;
+    margin: 0;
+    line-height: 1.6;
+  }
+
+  &:hover { border-color: $accent; transform: translateY(-2px); }
+}
+
+// ── Publications ──────────────────────────────────────────────────────────
+.pub {
+  padding: 1.3rem 0;
+  border-bottom: 1px solid $rule;
+
+  &:last-child { border-bottom: 0; }
+
+  .pub-year {
+    display: block;
+    font-family: $font-family-monospace;
+    font-size: .78rem;
+    color: $accent;
+    font-weight: 500;
+    letter-spacing: .04em;
+    margin-bottom: .3rem;
+  }
+
+  .pub-title {
+    font-family: $headings-font-family;
+    font-size: 1.12rem;
+    font-weight: 600;
+    line-height: 1.34;
+    margin-bottom: .35rem;
+    max-width: 62ch;
+
+    a { color: $ink; text-decoration: none; }
+    a:hover { color: $accent; text-decoration: underline; }
+  }
+
+  .pub-authors {
+    font-size: .89rem;
+    color: $ink-soft;
+    margin-bottom: .2rem;
+    line-height: 1.5;
+    strong, b { color: $ink; font-weight: 600; }
+  }
+
+  .pub-venue {
+    font-size: .89rem;
+    color: $ink-soft;
+    font-style: italic;
+    margin-bottom: .5rem;
+  }
+
+  .pub-links p {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    font-size: .82rem;
+    font-weight: 500;
+  }
+}
+
+// Collapsible abstract
+.pub details {
+  margin-top: .55rem;
+
+  summary {
+    cursor: pointer;
+    font-size: .82rem;
+    font-weight: 500;
+    color: $accent;
+    list-style: none;
+    display: inline-flex;
+    align-items: center;
+    gap: .3rem;
+    &::-webkit-details-marker { display: none; }
+    &::before { content: "▸"; font-size: .7rem; transition: transform .2s; }
+  }
+
+  &[open] summary::before { transform: rotate(90deg); }
+
+  .abstract {
+    margin-top: .7rem;
+    padding: .9rem 1.1rem;
+    background: $paper-2;
+    border-left: 2px solid $accent;
+    border-radius: 0 8px 8px 0;
+    font-size: .89rem;
+    color: $ink-soft;
+    line-height: 1.65;
+  }
+}
+
+// ── Compact entry list (talks, posters, teaching) ─────────────────────────
+.entries {
+  margin: 1.2rem 0;
+}
+
+.entry {
+  display: grid;
+  grid-template-columns: 74px 1fr;
+  gap: 1.1rem;
+  padding: .8rem 0;
+  border-bottom: 1px solid rgba(228, 224, 216, .65);
+  font-size: .93rem;
+  align-items: start;
+
+  &:last-child { border-bottom: 0; }
+
+  .entry-year {
+    display: block;
+    font-family: $font-family-monospace;
+    font-size: .78rem;
+    color: $accent;
+    padding-top: .2rem;
+    letter-spacing: .03em;
+    white-space: nowrap;
+  }
+
+  .entry-body {
+    .t { font-weight: 600; color: $ink; display: block; margin-bottom: .14rem;
+         a { color: $ink; text-decoration: none; }
+         a:hover { color: $accent; text-decoration: underline; } }
+    .m { color: $ink-soft; font-size: .88rem; }
+  }
+}
+
+@media (max-width: 620px) {
+  .entry { grid-template-columns: 1fr; gap: .2rem; }
+}
+
+// ── Timeline (CV) ─────────────────────────────────────────────────────────
+.timeline {
+  position: relative;
+  margin: 1.5rem 0 1.5rem;
+  padding-left: 1.6rem;
+  border-left: 1px solid $rule;
+}
+
+.tl-item {
+  position: relative;
+  padding-bottom: 1.6rem;
+
+  &::before {
+    content: "";
+    position: absolute;
+    left: -1.98rem; top: .42rem;
+    width: 9px; height: 9px;
+    border-radius: 50%;
+    background: $paper;
+    border: 2px solid $accent;
+  }
+
+  .tl-when {
+    display: block;
+    font-family: $font-family-monospace;
+    font-size: .76rem;
+    color: $accent;
+    letter-spacing: .03em;
+    margin-bottom: .25rem;
+  }
+
+  .tl-what { font-weight: 600; font-size: 1rem; margin-bottom: .1rem; }
+  .tl-where { color: $ink-soft; font-size: .91rem; }
+  .tl-detail { color: $ink-soft; font-size: .89rem; margin-top: .3rem; line-height: 1.6; max-width: 66ch; }
+}
+
+// ── Callout-ish note panel ────────────────────────────────────────────────
+.panel {
+  background: $paper-2;
+  border: 1px solid $rule;
+  border-radius: 12px;
+  padding: 1.2rem 1.4rem;
+  margin: 1.6rem 0;
+  font-size: .93rem;
+  color: $ink-soft;
+
+  p:last-child { margin-bottom: 0; }
+  strong { color: $ink; }
+}
+
+// ── Lab / project blocks ──────────────────────────────────────────────────
+.lab {
+  margin: 1.7rem 0;
+  padding-left: 1.1rem;
+  border-left: 3px solid $accent-soft;
+
+  h3 { margin-top: 0; }
+
+  .lab-meta {
+    font-size: .84rem;
+    color: $ink-soft;
+    margin-bottom: .6rem;
+    font-family: $font-family-monospace;
+    letter-spacing: .02em;
+  }
+}
+
+// ── Tags ──────────────────────────────────────────────────────────────────
+.tags {
+  margin-top: .9rem;
+  p { display: flex; flex-wrap: wrap; gap: .4rem; max-width: none; }
+}
+
+.tag {
+  font-size: .74rem;
+  font-weight: 500;
+  padding: .2rem .6rem;
+  border-radius: 999px;
+  background: $accent-soft;
+  color: $accent-deep;
+  letter-spacing: .01em;
+}
+
+// ── Footer ────────────────────────────────────────────────────────────────
+.nav-footer {
+  border-top: 1px solid $rule;
+  font-size: .84rem;
+  padding-top: 1.1rem;
+  padding-bottom: 1.1rem;
+
+  a { color: $ink-soft; text-decoration: none; }
+  a:hover { color: $accent; }
+}
+
+// ── PDF embed ─────────────────────────────────────────────────────────────
+.pdf-frame {
+  width: 100%;
+  height: 78vh;
+  border: 1px solid $rule;
+  border-radius: 10px;
+  margin: 1.2rem 0;
+}
+
+// ── Print ─────────────────────────────────────────────────────────────────
+@media print {
+  .navbar, .nav-footer, .linkrow, .portrait-wrap { display: none !important; }
+  body { font-size: 11pt; }
+}
+
+// ── Puerta de acceso al estudio ───────────────────────────────────────────
+.gate {
+  margin: 1.4rem 0 .4rem;
+  padding: 1.6rem;
+  border: 1px solid $rule;
+  border-radius: 14px;
+  background: #fff;
+  max-width: 34rem;
+}
+
+.gate-form {
+  display: flex;
+  gap: .6rem;
+  flex-wrap: wrap;
+
+  input {
+    flex: 1 1 14rem;
+    padding: .72rem .95rem;
+    font-family: $font-family-monospace;
+    font-size: 1rem;
+    letter-spacing: .06em;
+    border: 1px solid $rule;
+    border-radius: 9px;
+    background: $paper;
+    color: $ink;
+    &:focus { outline: 2px solid $accent; outline-offset: 1px; border-color: $accent; }
+    &::placeholder { letter-spacing: normal; color: $ink-soft; opacity: .65; }
+  }
+}
+
+.gate-btn {
+  padding: .72rem 1.3rem;
+  border: 0;
+  border-radius: 9px;
+  background: $accent;
+  color: #fff;
+  font-weight: 600;
+  font-size: .95rem;
+  cursor: pointer;
+  transition: background .18s ease;
+  &:hover:not(:disabled) { background: $accent-deep; }
+  &:disabled { opacity: .55; cursor: default; }
+}
+
+.gate-msg {
+  margin: .9rem 0 0;
+  font-size: .9rem;
+  min-height: 1.2em;
+  &.bad { color: #b4232a; }
+  &.ok  { color: $accent; }
+  &:empty { margin: 0; min-height: 0; }
+}
+
+.gate-notes {
+  margin-top: 2.2rem;
+  font-size: .93rem;
+  color: $ink-soft;
+
+  h3 { font-size: 1rem; margin-bottom: .6rem; }
+  li { margin-bottom: .3rem; }
+  ul { max-width: 62ch; }
+}

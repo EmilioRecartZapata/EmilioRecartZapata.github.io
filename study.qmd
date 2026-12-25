@@ -1,0 +1,34 @@
+---
+title: "Participate in a study"
+pagetitle: "Participate — Emilio Recart"
+description: "Online studies currently recruiting. Enter the access code you were given to begin."
+---
+
+::: {.panel}
+**Temporal Experience Tracing (TET).** You watch a short video, answer a few
+questions about what you felt, and then trace how the intensity of that feeling
+changed over time. It takes about 10 minutes and works on a phone, a tablet or a
+computer. Participation is anonymous and voluntary.
+:::
+
+## Open the study
+
+Enter the access code you received by email or from the research team.
+
+::: {#gate .gate}
+:::
+
+::: {.gate-notes}
+### Before you start
+
+- Use **headphones** if you can, and a quiet place where you will not be interrupted.
+- The video contains **emotionally negative content**. You can stop at any moment
+  by closing the window, with no consequence.
+- Do not reload the page once you have begun: the session would start over.
+- You will be asked for informed consent on the first screen.
+
+Problems with the code, or anything else?
+[recart.emilioz@gmail.com](mailto:recart.emilioz@gmail.com)
+:::
+
+<script src="assets/gate.js"></script>

@@ -1,0 +1,277 @@
+---
+title: "Publications"
+pagetitle: "Publications — Emilio Recart"
+description: "Peer-reviewed articles, posters and conference presentations."
+---
+
+Full list also on
+[Google Scholar](https://scholar.google.com/citations?user=3l2l_CUAAAAJ&hl=en),
+[ORCID](https://orcid.org/0000-0001-5210-3894) and
+[ResearchGate](https://www.researchgate.net/profile/Emilio-Recart).
+
+## Peer-reviewed articles
+
+::: {.pub}
+[2023]{.pub-year}
+
+::: {.pub-title}
+[A Spanish dataset for Targeted Sentiment Analysis of political headlines](https://publicaciones.sadio.org.ar/index.php/EJS/article/view/467)
+:::
+
+::: {.pub-authors}
+Pérez, J. M., **Recart Zapata, E.**, Alves Salgueiro, T., Furman, D., & Fernández Larrosa, P. N.
+:::
+
+::: {.pub-venue}
+Electronic Journal of SADIO (EJS), 22(1), 53–66
+:::
+
+::: {.pub-links}
+[Article →](https://publicaciones.sadio.org.ar/index.php/EJS/article/view/467)
+:::
+
+<details>
+<summary>Abstract</summary>
+::: {.abstract}
+Subjective texts have been extensively studied due to their potential to
+influence behaviours. While most research has focused on user-generated texts
+in social networks, other types of texts — such as news headlines expressing
+opinions on certain topics — can also influence judgment criteria during
+political decisions. In this paper we address the task of Targeted Sentiment
+Analysis for news headlines related to the 2019 Argentine presidential
+elections, published by major news outlets. To facilitate research in this
+area, we present a polarity dataset comprising 1,976 headlines that mention
+candidates at the target level. Our experiments using state-of-the-art
+classification algorithms based on pre-trained language models demonstrate the
+usefulness of target information for this task. We also provide public access
+to our data and models to foster further research.
+:::
+</details>
+:::
+
+::: {.pub}
+[2022]{.pub-year}
+
+::: {.pub-title}
+[Top-down modulation impairs priming susceptibility in complex decision-making with social implications](https://www.nature.com/articles/s41598-022-22707-x)
+:::
+
+::: {.pub-authors}
+Bernal, F. A., Alves Salgueiro, T., Brzostowski, A., **Recart Zapata, E.**, Caramés, A., Pérez, J. M., … Fernández Larrosa, P. N.
+:::
+
+::: {.pub-venue}
+Scientific Reports, 12(1), 17867
+:::
+
+::: {.pub-links}
+[Article →](https://www.nature.com/articles/s41598-022-22707-x)
+:::
+
+<details>
+<summary>Abstract</summary>
+::: {.abstract}
+Could social context variables prime complex decisions? Could top-down
+processes impair this priming susceptibility? Complex decisions have been
+mainly studied from economic and moral perspectives, and Dual Process Theories
+provide evidence of how these processes could be affected. To address these
+issues from a political perspective, online experiments were conducted.
+Participants (n = 252) were asked to choose a face from 4 options, each
+associated with different frequencies (repetition priming) or with phrases with
+different emotional valence (emotional priming), for an unspecified task (UST
+group) or an important task (IMT group). The most repeated face was chosen most
+in the UST group, and was associated with lower response times. Positive faces
+were equally chosen by both groups. To compare results in a more ecological
+situation, a social study was conducted during the 2019 Argentine Presidential
+Election, including online surveys (n = 3,673) and analysis of news media
+mentioning candidates. The familiarity and trust to each candidate explained
+the voting-probability for most of them, as well as correlated with their
+frequency of mentions in the news, their positive associations, and election
+results. Our results suggest complex decision-making is susceptible to priming,
+depending on top-down modulation.
+:::
+</details>
+:::
+
+::: {.pub}
+[2021]{.pub-year}
+
+::: {.pub-title}
+[Efectos de la necesidad de cierre cognitivo en los estilos decisorios: un abordaje exploratorio](https://publicaciones.sociales.uba.ar/index.php/psicologiasocial/article/view/7233)
+:::
+
+::: {.pub-authors}
+**Recart Zapata, E.**, Jaume, L. C., Passero, M. T., & Azzollini, S. C.
+:::
+
+::: {.pub-venue}
+Psocial, 7(2) — Universidad de Buenos Aires
+:::
+
+::: {.pub-links}
+[Article →](https://publicaciones.sociales.uba.ar/index.php/psicologiasocial/article/view/7233)
+[Repository →](https://ri.conicet.gov.ar/handle/11336/199945)
+:::
+
+<details>
+<summary>Abstract (Spanish)</summary>
+::: {.abstract}
+Los estilos decisorios se refieren a patrones cognitivos habituales que
+utilizan los sujetos en tareas decisorias cuando procesan la información.
+Recientes investigaciones han referido el rol que cumple la motivación
+epistémica de la Necesidad de Cierre Cognitivo en el procesamiento de la
+información. Esta influencia puede generar un procesamiento sesgado afectando
+la toma de decisiones. El presente estudio exploratorio tuvo como objetivo
+explorar la relación entre la Necesidad de Cierre Cognitivo y los estilos
+decisorios. Se tomó una muestra de 378 individuos residentes en la Ciudad de
+Buenos Aires y el Gran Buenos Aires, evaluados con el Test Revisado de
+Necesidad de Cierre Cognitivo (TR NCC) y la escala de Estilos Decisorios (ED).
+Los resultados indican que, si bien no existe una relación contundente entre
+ambas variables, este abordaje exploratorio debe seguir siendo explorado en
+futuras investigaciones.
+:::
+</details>
+:::
+
+## Posters
+
+::: {.entries}
+::: {.entry}
+[2023]{.entry-year}
+
+::: {.entry-body}
+[[Complex decision making could be induced by priming but prevented by top-down modulations](https://www.ibroneuroreports.org/article/S2667-2421(23)01772-4/fulltext)]{.t}
+[IBRO World Congress of Neuroscience · Granada, Spain]{.m}
+:::
+:::
+
+::: {.entry}
+[2022]{.entry-year}
+
+::: {.entry-body}
+[[Sentiment analysis in news media headlines in the 2019 presidential elections](https://www.cbs.mpg.de/1921946/b17_recart.pdf)]{.t}
+[9th Mind–Brain–Body Symposium · Max Planck Institute, Germany]{.m}
+:::
+:::
+
+::: {.entry}
+[2022]{.entry-year}
+
+::: {.entry-body}
+[[Complex decision-making could be facilitated by social modulation through repetition and emotional priming](https://www.cbs.mpg.de/1921764/a19_fernandez.pdf)]{.t}
+[9th Mind–Brain–Body Symposium · Max Planck Institute, Germany]{.m}
+:::
+:::
+
+::: {.entry}
+[2021]{.entry-year}
+
+::: {.entry-body}
+[[Sentiment analysis in media headlines, 2019 presidential election: exploratory analysis of the reliability study](https://saneurociencias.org.ar/wp-content/uploads/2023/07/EBOOK2021.pdf)]{.t}
+[Argentine Society of Neuroscience · Buenos Aires, Argentina]{.m}
+:::
+:::
+
+::: {.entry}
+[2019]{.entry-year}
+
+::: {.entry-body}
+[Axiological connotations of boredom and its relationship with mental health]{.t}
+[World Congress of Mental Health · Buenos Aires, Argentina]{.m}
+:::
+:::
+:::
+
+## Conference presentations
+
+::: {.entries}
+::: {.entry}
+[2024]{.entry-year}
+
+::: {.entry-body}
+[Role of the media in the 2023 electoral agenda]{.t}
+[**Recart, E.**, Broggi, D., Furman, D., Pérez, J. M., & Fernández Larrosa, P. N. — *SCT Proceedings in Interdisciplinary Insights and Innovations*, 2, 300]{.m}
+:::
+:::
+
+::: {.entry}
+[2024]{.entry-year}
+
+::: {.entry-body}
+[Gender at the causal basis of the new libertarian right]{.t}
+[Caramés, A., Nogueroles, P., **Recart, E.**, Cruzado, M., Martínez Valderrama, C. L., Alves Salgueiro, T., … Fernández Larrosa, P. N. — *SCT Proceedings in Interdisciplinary Insights and Innovations*, 2, 258]{.m}
+:::
+:::
+
+::: {.entry}
+[2023]{.entry-year}
+
+::: {.entry-body}
+[Complex decision-making could be induced by priming but prevented by top-down modulation]{.t}
+[Alves Salgueiro, T., Caramés, M. A., **Recart, E.**, & Fernández Larrosa, P. N. — *IBRO Neuroscience Reports*, 15, S824–S825]{.m}
+:::
+:::
+
+::: {.entry}
+[2021]{.entry-year}
+
+::: {.entry-body}
+[Understanding consciousness: global workspace theory and information integration]{.t}
+[Casas, A., **Recart, E.**, & País, A. — XIII International Congress of Research and Professional Practice in Psychology · XVII Meeting of Researchers in Psychology of MERCOSUR]{.m}
+:::
+:::
+
+::: {.entry}
+[2021]{.entry-year}
+
+::: {.entry-body}
+[Can aesthetic judgments be subliminally modulated? An affective priming study through pupillometry]{.t}
+[Sainz, A., Chianetta, M., Correa, M., Casas, A., **Recart, E.**, País, A., Bruno, N., & Andreau, M. — XII International Congress of Research and Professional Practice in Psychology]{.m}
+:::
+:::
+
+::: {.entry}
+[2020]{.entry-year}
+
+::: {.entry-body}
+[Complex decision making is facilitated by social modulation]{.t}
+[Bernal, F., Alves Salgueiro, T., Brzostowski, A., Caramés, M. A., **Recart, E.**, Furman, D., Pérez, J. M., & Fernández Larrosa, P. N. — Argentine Society of Neuroscience · Buenos Aires]{.m}
+:::
+:::
+
+::: {.entry}
+[2020]{.entry-year}
+
+::: {.entry-body}
+[Effects of the Need for Cognitive Closure on decision-making style: an exploratory approach]{.t}
+[**Recart, E.**, Passero, M., & Jaume, L. — XIII International Congress of Research and Professional Practice in Psychology]{.m}
+:::
+:::
+
+::: {.entry}
+[2019]{.entry-year}
+
+::: {.entry-body}
+[Questioning dimensionality in the Need for Cognitive Closure]{.t}
+[Passero, M., **Recart, E.**, & Jaume, J. — 2nd CLACIP Social Congress · 4th Latin American Congress for the Advancement of Psychological Sciences]{.m}
+:::
+:::
+
+::: {.entry}
+[2019]{.entry-year}
+
+::: {.entry-body}
+[Motivational aspects of Lay Epistemic Theory as a preponderant factor in the acquisition of knowledge]{.t}
+[**Recart, E.**, Passero, M., & Jaume, J. — 2nd CLACIP Social Congress · 4th Latin American Congress for the Advancement of Psychological Sciences]{.m}
+:::
+:::
+
+::: {.entry}
+[2019]{.entry-year}
+
+::: {.entry-body}
+[Correlational analysis of the effectiveness in the application of psychological first aid and urgent decision-making styles in rescuers]{.t}
+[Azzollini, S., Depaula, P., Pupko, V., Vidal, A., & **Recart, E.** — XI International Congress of Research and Professional Practice in Psychology]{.m}
+:::
+:::
+:::

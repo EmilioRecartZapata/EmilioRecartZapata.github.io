@@ -1,0 +1,77 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - "files/**"
+    - "images/**"
+    - "CNAME"
+
+website:
+  title: "Emilio Recart"
+  description: "Psychologist and PhD candidate in Social Neuroscience and Cognition. Consciousness, decision-making and the neural bases of social cognition."
+  site-url: "https://emiliorecartzapata.github.io"
+  favicon: images/favicon.svg
+  open-graph: true
+  twitter-card: false
+
+  navbar:
+    pinned: true
+    collapse-below: lg
+    title: "Emilio Recart"
+    left:
+      - text: "About"
+        href: index.qmd
+      - text: "Research"
+        href: research.qmd
+      - text: "Publications"
+        href: publications.qmd
+      - text: "Teaching"
+        href: teaching.qmd
+      - text: "CV"
+        href: cv.qmd
+      - text: "Participate"
+        href: study.qmd
+    right:
+      - icon: mortarboard-fill
+        href: "https://scholar.google.com/citations?user=3l2l_CUAAAAJ&hl=en"
+        aria-label: "Google Scholar"
+        target: _blank
+      - icon: person-badge-fill
+        href: "https://orcid.org/0000-0001-5210-3894"
+        aria-label: "ORCID"
+        target: _blank
+      - icon: github
+        href: "https://github.com/EmilioRecartZapata"
+        aria-label: "GitHub"
+        target: _blank
+      - icon: envelope-fill
+        href: "mailto:recart.emilioz@gmail.com"
+        aria-label: "Email"
+
+  page-footer:
+    border: true
+    left: "© 2026 Emilio Recart"
+    center: |
+      [ORCID](https://orcid.org/0000-0001-5210-3894) ·
+      [Google Scholar](https://scholar.google.com/citations?user=3l2l_CUAAAAJ&hl=en) ·
+      [ResearchGate](https://www.researchgate.net/profile/Emilio-Recart) ·
+      [GitHub](https://github.com/EmilioRecartZapata)
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme: [cosmo, assets/custom.scss]
+    toc: false
+    page-layout: full
+    grid:
+      body-width: 980px
+      sidebar-width: 0px
+      margin-width: 0px
+    link-external-newwindow: true
+    link-external-icon: false
+    smooth-scroll: true
+    anchor-sections: false
+    code-copy: false
+    email-obfuscation: none
+
+lang: en

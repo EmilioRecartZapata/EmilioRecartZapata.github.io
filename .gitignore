@@ -1,0 +1,7 @@
+/_site/
+/.quarto/
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+
+**/*.quarto_ipynb
