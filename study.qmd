@@ -5,14 +5,16 @@ description: "Online studies currently recruiting. Enter the access code you wer
 ---
 
 ::: {.panel}
-**Temporal Experience Tracing (TET).** You watch six short clips, seven to fifteen
-seconds each, separated by a fixation cross. Some show accidents; others show
-someone pulling off something difficult. They are drawn at random from a larger
-set, so no two participants see quite the same sequence. Then you choose the one
-that felt most intense to you, answer a few questions about it, and trace with
-your finger how the intensity of that feeling changed second by second. It takes
-about ten minutes and works on a phone, a tablet or a computer. Participation is
-anonymous and voluntary.
+**Temporal Experience Tracing (TET).** The study comes in **two parts**. One part
+shows real accidents and falls; the other shows someone pulling off something
+difficult on a skateboard, a BMX or in parkour. Which part comes first is decided
+by a coin toss. In each part you watch a run of short clips, seven to fifteen
+seconds each, separated by a fixation cross; then you choose the one that felt
+most intense to you, answer a few questions about it, and trace with your finger
+how the intensity of that feeling changed second by second. Ten clips in all,
+drawn at random from a larger set, so no two participants see quite the same
+sequence. It takes about twenty minutes and works on a phone, a tablet or a
+computer. Participation is anonymous and voluntary.
 :::
 
 ## Open the study
@@ -27,16 +29,22 @@ Enter the access code you received by email or from the research team.
 
 - Find a **quiet place** where you will not be interrupted. The clips have no sound,
   so headphones are not needed.
-- Some of the clips show **emotionally negative content** — real accidents and falls.
-  A **Skip this video** button appears a few seconds into each clip: if one is too
-  much, cut it short and move on, no explanation needed. You can also stop
-  altogether at any moment by closing the window, with no consequence.
-- Watch the six before choosing: you only trace the one you pick.
+- One of the two parts shows **emotionally negative content** — real accidents and
+  falls. A screen tells you which part is coming before it starts. A **Skip this
+  video** button appears a few seconds into each clip: if one is too much, cut it
+  short and move on, no explanation needed. You can also stop altogether at any
+  moment by closing the window, with no consequence.
+- Watch a whole part before choosing: you only trace the one clip you pick, and you
+  do this once per part.
 - The tracing screen gives you a few seconds of practice before the clip starts.
   Rest your finger on the graph and move it up and down until you are comfortable —
   the video begins when the marker reaches the dashed line.
-- Do not reload the page once you have begun: the session would start over.
+- **Set aside about twenty minutes.** Do not reload the page once you have begun:
+  the session would start over from the first part.
 - You will be asked for informed consent on the first screen.
+- The study runs on a lab machine that is not switched on around the clock. If the
+  page tells you the server is not responding, it is not your code — try again
+  later, or write and we will tell you when it is back up.
 
 Problems with the code, or anything else?
 [recart.emilioz@gmail.com](mailto:recart.emilioz@gmail.com)

@@ -25,7 +25,7 @@
     // TEMPORAL: tunel de prueba hacia el JATOS del computador de Emilio.
     // Muere al cerrar el tunel. Para produccion, pon aqui tu servidor JATOS
     // definitivo (p. ej. https://jatos.mindprobe.eu) y vuelve a publicar.
-    jatosBase: 'https://reform-enable-consider-potentially.trycloudflare.com',
+    jatosBase: 'https://message-finished-hair-transformation.trycloudflare.com',
 
     mode: 'token',          // 'token' (seguro) | 'shared' (cómodo)
 
@@ -38,6 +38,14 @@
     // ¿Se abre en la misma pestaña o en una nueva? Misma pestaña evita
     // que el bloqueador de pop-ups la cierre.
     sameTab: true,
+
+    // Antes de mandar a nadie al servidor, comprueba que conteste.
+    // Sin esto, si el servidor esta apagado el participante aterriza en la
+    // pantalla de error del navegador y cree que la pagina esta rota.
+    // El chequeo es best-effort: si falla, igual se ofrece el enlace a mano,
+    // porque un falso negativo no puede dejar fuera a alguien que si podia entrar.
+    preflight: true,
+    preflightTimeoutMs: 6000,
   };
 
   const $ = (s, el = document) => el.querySelector(s);
@@ -85,7 +93,43 @@
     input.select();
   }
 
-  form.addEventListener('submit', (e) => {
+  /* ¿Contesta el servidor del estudio?
+   * Va en modo no-cors: no podemos leer la respuesta (es otro origen), pero sí
+   * distinguir "contestó algo" de "no existe / no responde", que es justo el
+   * fallo que nos interesa: el túnel caído. */
+  async function serverResponde(base) {
+    if (!CONFIG.preflight) return true;
+    const ctrl = new AbortController();
+    const to = setTimeout(() => ctrl.abort(), CONFIG.preflightTimeoutMs);
+    try {
+      await fetch(base.replace(/\/+$/, '') + '/', {
+        mode: 'no-cors', cache: 'no-store', redirect: 'follow', signal: ctrl.signal,
+      });
+      return true;
+    } catch {
+      return false;                       // DNS muerto, conexión rechazada o timeout
+    } finally {
+      clearTimeout(to);
+    }
+  }
+
+  /* Servidor caído: se lo decimos con todas sus letras y le dejamos el enlace
+     por si el chequeo se equivocó. */
+  function offline(url) {
+    msg.className = 'gate-msg bad';
+    msg.replaceChildren(
+      document.createTextNode(
+        'The study server is not responding right now. This is usually temporary — ' +
+        'it runs on a lab machine that is not always on. Please try again later, ' +
+        'or write to the address below and we will tell you when it is back. '),
+      Object.assign(document.createElement('a'), {
+        href: url, textContent: 'Try opening it anyway', rel: 'noopener',
+      }));
+    button.disabled = false;
+    button.textContent = 'Try again';
+  }
+
+  form.addEventListener('submit', async (e) => {
     e.preventDefault();
 
     if (CONFIG.jatosBase.includes('TU-SERVIDOR-JATOS') || !CONFIG.jatosBase.startsWith('http')) {
@@ -102,6 +146,8 @@
     msg.textContent = 'Opening the study…';
     msg.className = 'gate-msg ok';
     button.disabled = true;
+
+    if (!(await serverResponde(CONFIG.jatosBase))) { offline(url); return; }
 
     if (CONFIG.sameTab) location.href = url;
     else {
