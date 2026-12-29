@@ -22,9 +22,8 @@
   const CONFIG = {
     // Dirección de tu servidor JATOS, sin barra final.
     // Local para probar: 'http://localhost:9000'
-    // TEMPORAL: tunel de prueba hacia el JATOS del computador de Emilio.
-    // Muere al cerrar el tunel. Para produccion, pon aqui tu servidor JATOS
-    // definitivo (p. ej. https://jatos.mindprobe.eu) y vuelve a publicar.
+    // Servidor permanente: MindProbe (JATOS gratuito de ESCoP). No depende de ningun
+    // computador propio. Para cambiarlo: ./jatos.sh servidor <url> <codigo>
     jatosBase: 'https://occurring-seating-attitudes-pottery.trycloudflare.com',
 
     mode: 'token',          // 'token' (seguro) | 'shared' (cómodo)
@@ -120,8 +119,8 @@
     msg.replaceChildren(
       document.createTextNode(
         'The study server is not responding right now. This is usually temporary — ' +
-        'it runs on a lab machine that is not always on. Please try again later, ' +
-        'or write to the address below and we will tell you when it is back. '),
+        'please try again in a few minutes. If it keeps happening, write to the ' +
+        'address below. '),
       Object.assign(document.createElement('a'), {
         href: url, textContent: 'Try opening it anyway', rel: 'noopener',
       }));
