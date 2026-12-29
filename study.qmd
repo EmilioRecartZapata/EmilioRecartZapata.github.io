@@ -52,4 +52,4 @@ Problems with the code, or anything else?
 [recart.emilioz@gmail.com](mailto:recart.emilioz@gmail.com)
 :::
 
-<script src="assets/gate.js"></script>
+<script src="assets/gate.js?v=1798584474"></script>

@@ -24,7 +24,7 @@
     // Local para probar: 'http://localhost:9000'
     // Servidor permanente: MindProbe (JATOS gratuito de ESCoP). No depende de ningun
     // computador propio. Para cambiarlo: ./jatos.sh servidor <url> <codigo>
-    jatosBase: 'https://occurring-seating-attitudes-pottery.trycloudflare.com',
+    jatosBase: 'https://jatos.mindprobe.eu',
 
     mode: 'token',          // 'token' (seguro) | 'shared' (cómodo)
 
