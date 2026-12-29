@@ -9,6 +9,8 @@ project:
     - "projects/**/*.qmd"
     - "!projects/places/notebooks/"
   resources:
+    # study.qmd lo pide con ?v=..., y asi Quarto no lo detecta solo: sin esto da 404.
+    - assets/gate.js
     - "files/**"
     - "images/**"
     - "CNAME"
