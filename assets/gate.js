@@ -25,7 +25,7 @@
     // TEMPORAL: tunel de prueba hacia el JATOS del computador de Emilio.
     // Muere al cerrar el tunel. Para produccion, pon aqui tu servidor JATOS
     // definitivo (p. ej. https://jatos.mindprobe.eu) y vuelve a publicar.
-    jatosBase: 'https://effectiveness-lawyer-starting-leeds.trycloudflare.com',
+    jatosBase: 'https://occurring-seating-attitudes-pottery.trycloudflare.com',
 
     mode: 'token',          // 'token' (seguro) | 'shared' (cómodo)
 
